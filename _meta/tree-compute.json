@@ -1,0 +1,156 @@
+{
+  "slug": "compute",
+  "en": "Compute",
+  "ko": "컴퓨트",
+  "main_url": "https://docs.databricks.com/aws/en/compute/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "serverless.html",
+      "folder": "serverless",
+      "url": "https://docs.databricks.com/aws/en/compute/serverless/notebooks",
+      "en": "Serverless compute",
+      "ko": "서버리스 컴퓨트",
+      "children": [
+        {
+          "file": "limitations.html",
+          "folder": "limitations",
+          "url": "https://docs.databricks.com/aws/en/compute/serverless/limitations",
+          "en": "Serverless compute limitations",
+          "ko": "서버리스 컴퓨트 제한 사항",
+          "children": []
+        },
+        {
+          "file": "best-practices.html",
+          "folder": "best-practices",
+          "url": "https://docs.databricks.com/aws/en/compute/serverless/best-practices",
+          "en": "Best practices for serverless compute",
+          "ko": "서버리스 컴퓨트 모범 사례",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "classic.html",
+      "folder": "classic",
+      "url": "https://docs.databricks.com/aws/en/compute/use-compute",
+      "en": "Classic compute",
+      "ko": "클래식 컴퓨트",
+      "children": [
+        {
+          "file": "configure.html",
+          "folder": "configure",
+          "url": "https://docs.databricks.com/aws/en/compute/configure",
+          "en": "Compute configuration reference",
+          "ko": "컴퓨트 구성 레퍼런스",
+          "children": []
+        },
+        {
+          "file": "clusters-manage.html",
+          "folder": "clusters-manage",
+          "url": "https://docs.databricks.com/aws/en/compute/clusters-manage",
+          "en": "Manage classic compute",
+          "ko": "클래식 컴퓨트 관리",
+          "children": []
+        },
+        {
+          "file": "pool-index.html",
+          "folder": "pool-index",
+          "url": "https://docs.databricks.com/aws/en/compute/pool-index",
+          "en": "Connect to pools",
+          "ko": "풀(Pool) 연결",
+          "children": []
+        },
+        {
+          "file": "cluster-config-best-practices.html",
+          "folder": "cluster-config-best-practices",
+          "url": "https://docs.databricks.com/aws/en/compute/cluster-config-best-practices",
+          "en": "Compute configuration recommendations",
+          "ko": "컴퓨트 구성 권장사항",
+          "children": []
+        },
+        {
+          "file": "gpu.html",
+          "folder": "gpu",
+          "url": "https://docs.databricks.com/aws/en/compute/gpu",
+          "en": "GPU-enabled compute",
+          "ko": "GPU 활성화 컴퓨트",
+          "children": []
+        },
+        {
+          "file": "custom-containers.html",
+          "folder": "custom-containers",
+          "url": "https://docs.databricks.com/aws/en/compute/custom-containers",
+          "en": "Databricks Container Services",
+          "ko": "Databricks Container Services",
+          "children": []
+        },
+        {
+          "file": "standard-overview.html",
+          "folder": "standard-overview",
+          "url": "https://docs.databricks.com/aws/en/compute/standard-overview",
+          "en": "Standard compute overview",
+          "ko": "Standard 컴퓨트 개요",
+          "children": []
+        },
+        {
+          "file": "dedicated-overview.html",
+          "folder": "dedicated-overview",
+          "url": "https://docs.databricks.com/aws/en/compute/dedicated-overview",
+          "en": "Dedicated compute overview",
+          "ko": "Dedicated 컴퓨트 개요",
+          "children": []
+        },
+        {
+          "file": "cluster-metrics.html",
+          "folder": "cluster-metrics",
+          "url": "https://docs.databricks.com/aws/en/compute/cluster-metrics",
+          "en": "View compute metrics",
+          "ko": "컴퓨트 메트릭 보기",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "sql-warehouse.html",
+      "folder": "sql-warehouse",
+      "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/",
+      "en": "SQL warehouses",
+      "ko": "SQL 웨어하우스",
+      "children": [
+        {
+          "file": "warehouse-types.html",
+          "folder": "warehouse-types",
+          "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/warehouse-types",
+          "en": "SQL warehouse types",
+          "ko": "SQL 웨어하우스 타입",
+          "children": []
+        },
+        {
+          "file": "warehouse-behavior.html",
+          "folder": "warehouse-behavior",
+          "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/warehouse-behavior",
+          "en": "SQL warehouse sizing, scaling, and queuing behavior",
+          "ko": "SQL 웨어하우스 사이징·스케일링·큐잉",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "photon.html",
+      "folder": "photon",
+      "url": "https://docs.databricks.com/aws/en/compute/photon",
+      "en": "Photon",
+      "ko": "Photon",
+      "children": []
+    },
+    {
+      "file": "lakeguard.html",
+      "folder": "lakeguard",
+      "url": "https://docs.databricks.com/aws/en/compute/lakeguard",
+      "en": "Lakeguard",
+      "ko": "Lakeguard",
+      "children": []
+    }
+  ]
+}

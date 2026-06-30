@@ -1,0 +1,252 @@
+{
+  "slug": "data-sharing",
+  "en": "Data sharing",
+  "ko": "데이터 공유",
+  "main_url": "https://docs.databricks.com/aws/en/data-sharing/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "delta-sharing.html",
+      "folder": "delta-sharing",
+      "url": "https://docs.databricks.com/aws/en/delta-sharing/",
+      "en": "Delta Sharing",
+      "ko": "Delta Sharing",
+      "children": [
+        {
+          "file": "set-up.html",
+          "folder": "set-up",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/set-up",
+          "en": "Enable your Databricks account for Delta Sharing",
+          "ko": "Delta Sharing 계정 설정 (제공자용)",
+          "children": []
+        },
+        {
+          "file": "create-share.html",
+          "folder": "create-share",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/create-share",
+          "en": "Create shares for Delta Sharing",
+          "ko": "Delta Sharing 공유 생성",
+          "children": []
+        },
+        {
+          "file": "create-recipient.html",
+          "folder": "create-recipient",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/create-recipient",
+          "en": "Create data recipients (Databricks-to-Databricks)",
+          "ko": "Delta Sharing 수신자 생성 (Databricks-to-Databricks)",
+          "children": []
+        },
+        {
+          "file": "create-recipient-token.html",
+          "folder": "create-recipient-token",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/create-recipient-token",
+          "en": "Create recipients with bearer tokens (open sharing)",
+          "ko": "오픈 공유 수신자 생성 (베어러 토큰)",
+          "children": []
+        },
+        {
+          "file": "create-recipient-oidc-fed.html",
+          "folder": "create-recipient-oidc-fed",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/create-recipient-oidc-fed",
+          "en": "Enable OIDC federation for Delta Sharing recipients",
+          "ko": "오픈 공유 OIDC 페더레이션 활성화",
+          "children": []
+        },
+        {
+          "file": "grant-access.html",
+          "folder": "grant-access",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/grant-access",
+          "en": "Manage access to Delta Sharing data shares (for providers)",
+          "ko": "Delta Sharing 공유 액세스 관리 (제공자용)",
+          "children": []
+        },
+        {
+          "file": "read-data-open.html",
+          "folder": "read-data-open",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/read-data-open",
+          "en": "Read data shared using open sharing (with bearer tokens)",
+          "ko": "오픈 공유로 공유 데이터 읽기 (베어러 토큰)",
+          "children": []
+        },
+        {
+          "file": "sharing-over-oidc-u2m.html",
+          "folder": "sharing-over-oidc-u2m",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/sharing-over-oidc-u2m",
+          "en": "Read data shared using OIDC federation (U2M flow)",
+          "ko": "OIDC 페더레이션 (U2M)으로 공유 데이터 읽기",
+          "children": []
+        },
+        {
+          "file": "sharing-over-oidc-m2m.html",
+          "folder": "sharing-over-oidc-m2m",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/sharing-over-oidc-m2m",
+          "en": "Read data shared using OIDC federation (M2M flow)",
+          "ko": "OIDC 페더레이션 (M2M)으로 공유 데이터 읽기",
+          "children": []
+        },
+        {
+          "file": "read-data-databricks.html",
+          "folder": "read-data-databricks",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/read-data-databricks",
+          "en": "Read data shared using Databricks-to-Databricks Delta Sharing (for recipients)",
+          "ko": "D2D Delta Sharing으로 공유 데이터 읽기 (수신자용)",
+          "children": []
+        },
+        {
+          "file": "audit-logs.html",
+          "folder": "audit-logs",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/audit-logs",
+          "en": "Audit and monitor data sharing",
+          "ko": "데이터 공유 감사·모니터링",
+          "children": []
+        },
+        {
+          "file": "share-data-databricks.html",
+          "folder": "share-data-databricks",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/share-data-databricks",
+          "en": "What is the Delta Sharing Databricks-to-Databricks protocol?",
+          "ko": "D2D Delta Sharing 프로토콜이란?",
+          "children": []
+        },
+        {
+          "file": "share-data-open.html",
+          "folder": "share-data-open",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/share-data-open",
+          "en": "What is the Delta Sharing open sharing protocol?",
+          "ko": "Delta Sharing 오픈 공유 프로토콜이란?",
+          "children": []
+        },
+        {
+          "file": "sap-bdc.html",
+          "folder": "sap-bdc",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/sap-bdc/",
+          "en": "What is the SAP BDC Connector for Databricks?",
+          "ko": "SAP BDC Connector for Databricks란?",
+          "children": []
+        },
+        {
+          "file": "manage-egress.html",
+          "folder": "manage-egress",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/manage-egress",
+          "en": "Monitor and manage Delta Sharing egress costs (for providers)",
+          "ko": "Delta Sharing 유출 비용 모니터링·관리 (제공자용)",
+          "children": []
+        },
+        {
+          "file": "recipient.html",
+          "folder": "recipient",
+          "url": "https://docs.databricks.com/aws/en/delta-sharing/recipient",
+          "en": "Access data shared with you using Delta Sharing (for recipients)",
+          "ko": "Delta Sharing으로 공유 데이터 액세스 (수신자용)",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "marketplace.html",
+      "folder": "marketplace",
+      "url": "https://docs.databricks.com/aws/en/marketplace/",
+      "en": "Marketplace",
+      "ko": "마켓플레이스",
+      "children": [
+        {
+          "file": "get-started-consumer.html",
+          "folder": "get-started-consumer",
+          "url": "https://docs.databricks.com/aws/en/marketplace/get-started-consumer",
+          "en": "Access data products in Databricks Marketplace (UC-enabled workspaces)",
+          "ko": "Marketplace 데이터 제품 액세스 (UC 워크스페이스)",
+          "children": []
+        },
+        {
+          "file": "get-started-consumer-open.html",
+          "folder": "get-started-consumer-open",
+          "url": "https://docs.databricks.com/aws/en/marketplace/get-started-consumer-open",
+          "en": "Access data products using external platforms",
+          "ko": "Marketplace 데이터 제품 외부 플랫폼 액세스",
+          "children": []
+        },
+        {
+          "file": "become-provider.html",
+          "folder": "become-provider",
+          "url": "https://docs.databricks.com/aws/en/marketplace/become-provider",
+          "en": "Become a Databricks Marketplace provider",
+          "ko": "Marketplace 제공자 되기",
+          "children": []
+        },
+        {
+          "file": "private-exchange.html",
+          "folder": "private-exchange",
+          "url": "https://docs.databricks.com/aws/en/marketplace/private-exchange",
+          "en": "Create and manage private exchanges",
+          "ko": "Marketplace 비공개 거래소 생성·관리",
+          "children": []
+        },
+        {
+          "file": "create-listing.html",
+          "folder": "create-listing",
+          "url": "https://docs.databricks.com/aws/en/marketplace/create-listing",
+          "en": "Create a Databricks Marketplace listing",
+          "ko": "Marketplace 목록 생성",
+          "children": []
+        },
+        {
+          "file": "provider-policies.html",
+          "folder": "provider-policies",
+          "url": "https://docs.databricks.com/aws/en/marketplace/provider-policies",
+          "en": "Marketplace provider policies",
+          "ko": "Marketplace 제공자 정책",
+          "children": []
+        },
+        {
+          "file": "manage-requests-consumer.html",
+          "folder": "manage-requests-consumer",
+          "url": "https://docs.databricks.com/aws/en/marketplace/manage-requests-consumer",
+          "en": "Manage Marketplace requests and shared data (for consumers)",
+          "ko": "Marketplace 요청·공유 데이터 관리 (소비자용)",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "clean-rooms.html",
+      "folder": "clean-rooms",
+      "url": "https://docs.databricks.com/aws/en/clean-rooms/",
+      "en": "Clean Rooms",
+      "ko": "클린룸",
+      "children": [
+        {
+          "file": "create-clean-room.html",
+          "folder": "create-clean-room",
+          "url": "https://docs.databricks.com/aws/en/clean-rooms/create-clean-room",
+          "en": "Create clean rooms",
+          "ko": "클린룸 생성",
+          "children": []
+        },
+        {
+          "file": "clean-room-notebook.html",
+          "folder": "clean-room-notebook",
+          "url": "https://docs.databricks.com/aws/en/clean-rooms/clean-room-notebook",
+          "en": "Run notebooks in clean rooms",
+          "ko": "클린룸에서 노트북 실행",
+          "children": []
+        },
+        {
+          "file": "manage-clean-room.html",
+          "folder": "manage-clean-room",
+          "url": "https://docs.databricks.com/aws/en/clean-rooms/manage-clean-room",
+          "en": "Manage clean rooms",
+          "ko": "클린룸 관리",
+          "children": []
+        },
+        {
+          "file": "clean-room-collaborator.html",
+          "folder": "clean-room-collaborator",
+          "url": "https://docs.databricks.com/aws/en/clean-rooms/clean-room-collaborator",
+          "en": "Work with Databricks clean rooms as an invited collaborator",
+          "ko": "초대된 협력자로 클린룸 작업",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

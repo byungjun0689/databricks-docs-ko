@@ -1,0 +1,196 @@
+{
+  "slug": "business-intelligence",
+  "en": "Business intelligence",
+  "ko": "비즈니스 인텔리전스",
+  "main_url": "https://docs.databricks.com/aws/en/dashboards/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "author.html",
+      "folder": "author",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/",
+      "en": "Author dashboards",
+      "ko": "대시보드 작성",
+      "children": [
+        {
+          "file": "dashboard-agent.html",
+          "folder": "dashboard-agent",
+          "url": "https://docs.databricks.com/aws/en/dashboards/manage/dashboard-agent",
+          "en": "Use Genie Code for dashboard authoring",
+          "ko": "Genie Code 대시보드 작성",
+          "children": []
+        },
+        {
+          "file": "create-dashboard.html",
+          "folder": "create-dashboard",
+          "url": "https://docs.databricks.com/aws/en/dashboards/tutorials/create-dashboard",
+          "en": "Create a dashboard",
+          "ko": "대시보드 생성 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "limits.html",
+          "folder": "limits",
+          "url": "https://docs.databricks.com/aws/en/dashboards/limits",
+          "en": "Dashboard limits",
+          "ko": "대시보드 제한",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "datasets.html",
+      "folder": "datasets",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/data-modeling/datasets",
+      "en": "Datasets",
+      "ko": "데이터셋",
+      "children": []
+    },
+    {
+      "file": "visualizations.html",
+      "folder": "visualizations",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/",
+      "en": "Visualizations",
+      "ko": "시각화",
+      "children": [
+        {
+          "file": "types.html",
+          "folder": "types",
+          "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/types",
+          "en": "AI/BI dashboard visualization types",
+          "ko": "시각화 유형",
+          "children": []
+        },
+        {
+          "file": "tables.html",
+          "folder": "tables",
+          "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/tables",
+          "en": "Table and pivot table visualizations",
+          "ko": "테이블·피벗 테이블",
+          "children": []
+        },
+        {
+          "file": "maps.html",
+          "folder": "maps",
+          "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/maps",
+          "en": "Map visualizations",
+          "ko": "맵 시각화",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "filters.html",
+      "folder": "filters",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/filters/",
+      "en": "Filters",
+      "ko": "필터",
+      "children": []
+    },
+    {
+      "file": "custom-calculations.html",
+      "folder": "custom-calculations",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/data-modeling/custom-calculations/",
+      "en": "Custom calculations",
+      "ko": "사용자 정의 계산식",
+      "children": []
+    },
+    {
+      "file": "settings.html",
+      "folder": "settings",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/settings",
+      "en": "Dashboard settings",
+      "ko": "대시보드 설정",
+      "children": []
+    },
+    {
+      "file": "share.html",
+      "folder": "share",
+      "url": "https://docs.databricks.com/aws/en/dashboards/share/share",
+      "en": "Publish and share",
+      "ko": "게시 및 공유",
+      "children": []
+    },
+    {
+      "file": "schedule.html",
+      "folder": "schedule",
+      "url": "https://docs.databricks.com/aws/en/dashboards/share/schedule-subscribe",
+      "en": "Schedule and subscribe",
+      "ko": "일정 예약 및 구독",
+      "children": []
+    },
+    {
+      "file": "embedding.html",
+      "folder": "embedding",
+      "url": "https://docs.databricks.com/aws/en/dashboards/share/embedding/",
+      "en": "Embed dashboards",
+      "ko": "대시보드 임베드",
+      "children": [
+        {
+          "file": "basic.html",
+          "folder": "basic",
+          "url": "https://docs.databricks.com/aws/en/dashboards/share/embedding/basic",
+          "en": "Basic dashboard embedding",
+          "ko": "기본 임베딩",
+          "children": []
+        },
+        {
+          "file": "external-embed.html",
+          "folder": "external-embed",
+          "url": "https://docs.databricks.com/aws/en/dashboards/share/embedding/external-embed",
+          "en": "Embedding for external users",
+          "ko": "외부 사용자 임베딩",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "genie-spaces.html",
+      "folder": "genie-spaces",
+      "url": "https://docs.databricks.com/aws/en/dashboards/genie-spaces",
+      "en": "Genie Spaces",
+      "ko": "Genie 스페이스 연동",
+      "children": []
+    },
+    {
+      "file": "import-export.html",
+      "folder": "import-export",
+      "url": "https://docs.databricks.com/aws/en/dashboards/automate/import-export",
+      "en": "Import and export",
+      "ko": "가져오기/내보내기",
+      "children": []
+    },
+    {
+      "file": "git-support.html",
+      "folder": "git-support",
+      "url": "https://docs.databricks.com/aws/en/dashboards/automate/git-support",
+      "en": "Source control",
+      "ko": "Git 연동",
+      "children": []
+    },
+    {
+      "file": "rest-api.html",
+      "folder": "rest-api",
+      "url": "https://docs.databricks.com/aws/en/dashboards/tutorials/workspace-dashboard-api",
+      "en": "REST APIs",
+      "ko": "REST API",
+      "children": []
+    },
+    {
+      "file": "jobs.html",
+      "folder": "jobs",
+      "url": "https://docs.databricks.com/aws/en/jobs/dashboard",
+      "en": "Lakeflow Jobs",
+      "ko": "Jobs 연동",
+      "children": []
+    },
+    {
+      "file": "monitor-usage.html",
+      "folder": "monitor-usage",
+      "url": "https://docs.databricks.com/aws/en/dashboards/monitor-usage",
+      "en": "Monitor usage",
+      "ko": "사용량 모니터링",
+      "children": []
+    }
+  ]
+}

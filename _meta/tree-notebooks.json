@@ -1,0 +1,153 @@
+{
+  "slug": "notebooks",
+  "en": "Notebooks",
+  "ko": "노트북",
+  "main_url": "https://docs.databricks.com/aws/en/notebooks/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "quick-start.html",
+      "folder": "quick-start",
+      "url": "https://docs.databricks.com/aws/en/getting-started/quick-start",
+      "en": "Query and visualize",
+      "ko": "쿼리 및 시각화",
+      "children": []
+    },
+    {
+      "file": "import-visualize.html",
+      "folder": "import-visualize",
+      "url": "https://docs.databricks.com/aws/en/getting-started/import-visualize-data",
+      "en": "Import and visualize CSV",
+      "ko": "CSV 가져오기 및 시각화",
+      "children": []
+    },
+    {
+      "file": "eda-tutorial.html",
+      "folder": "eda-tutorial",
+      "url": "https://docs.databricks.com/aws/en/notebooks/eda-tutorial",
+      "en": "EDA techniques",
+      "ko": "EDA 기법",
+      "children": []
+    },
+    {
+      "file": "end-to-end-ml.html",
+      "folder": "end-to-end-ml",
+      "url": "https://docs.databricks.com/aws/en/mlflow/end-to-end-example",
+      "en": "End-to-end classic ML",
+      "ko": "엔드 투 엔드 클래식 ML",
+      "children": []
+    },
+    {
+      "file": "basic-editing.html",
+      "folder": "basic-editing",
+      "url": "https://docs.databricks.com/aws/en/notebooks/basic-editing",
+      "en": "Basic editing",
+      "ko": "기본 편집",
+      "children": []
+    },
+    {
+      "file": "notebooks-code.html",
+      "folder": "notebooks-code",
+      "url": "https://docs.databricks.com/aws/en/notebooks/notebooks-code",
+      "en": "Develop code in notebooks",
+      "ko": "코드 개발",
+      "children": []
+    },
+    {
+      "file": "run-notebook.html",
+      "folder": "run-notebook",
+      "url": "https://docs.databricks.com/aws/en/notebooks/run-notebook",
+      "en": "Run notebooks",
+      "ko": "노트북 실행",
+      "children": []
+    },
+    {
+      "file": "ds-agent.html",
+      "folder": "ds-agent",
+      "url": "https://docs.databricks.com/aws/en/notebooks/ds-agent",
+      "en": "Data Science Agent",
+      "ko": "Data Science Agent",
+      "children": []
+    },
+    {
+      "file": "export-import.html",
+      "folder": "export-import",
+      "url": "https://docs.databricks.com/aws/en/notebooks/notebook-export-import",
+      "en": "Import and export notebooks",
+      "ko": "가져오기/내보내기",
+      "children": []
+    },
+    {
+      "file": "collaborate.html",
+      "folder": "collaborate",
+      "url": "https://docs.databricks.com/aws/en/notebooks/notebooks-collaborate",
+      "en": "Collaborate using notebooks",
+      "ko": "협업",
+      "children": []
+    },
+    {
+      "file": "dashboards.html",
+      "folder": "dashboards",
+      "url": "https://docs.databricks.com/aws/en/notebooks/dashboards",
+      "en": "Dashboards in notebooks",
+      "ko": "노트북 내 대시보드",
+      "children": []
+    },
+    {
+      "file": "code-assistant.html",
+      "folder": "code-assistant",
+      "url": "https://docs.databricks.com/aws/en/notebooks/code-assistant",
+      "en": "Code help using Genie Code",
+      "ko": "Genie Code 도우미",
+      "children": []
+    },
+    {
+      "file": "debugger.html",
+      "folder": "debugger",
+      "url": "https://docs.databricks.com/aws/en/notebooks/debugger",
+      "en": "Debug notebooks",
+      "ko": "디버깅",
+      "children": []
+    },
+    {
+      "file": "testing.html",
+      "folder": "testing",
+      "url": "https://docs.databricks.com/aws/en/notebooks/testing",
+      "en": "Unit testing",
+      "ko": "단위 테스트",
+      "children": []
+    },
+    {
+      "file": "widgets.html",
+      "folder": "widgets",
+      "url": "https://docs.databricks.com/aws/en/notebooks/widgets",
+      "en": "Databricks widgets",
+      "ko": "위젯",
+      "children": []
+    },
+    {
+      "file": "outputs.html",
+      "folder": "outputs",
+      "url": "https://docs.databricks.com/aws/en/notebooks/notebook-outputs",
+      "en": "Outputs and results",
+      "ko": "출력 및 결과",
+      "children": []
+    },
+    {
+      "file": "workflows.html",
+      "folder": "workflows",
+      "url": "https://docs.databricks.com/aws/en/notebooks/notebook-workflows",
+      "en": "Orchestrate and modularize",
+      "ko": "오케스트레이션",
+      "children": []
+    },
+    {
+      "file": "best-practices.html",
+      "folder": "best-practices",
+      "url": "https://docs.databricks.com/aws/en/notebooks/best-practices",
+      "en": "Best practices",
+      "ko": "모범 사례",
+      "children": []
+    }
+  ]
+}

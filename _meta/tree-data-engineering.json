@@ -1,0 +1,578 @@
+{
+  "slug": "data-engineering",
+  "section": "Data Management",
+  "en": "Data engineering",
+  "ko": "데이터 엔지니어링",
+  "main_url": "https://docs.databricks.com/aws/en/data-engineering/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "lakeflow-connect.html",
+      "folder": "lakeflow-connect",
+      "url": "https://docs.databricks.com/aws/en/ingestion/",
+      "en": "Lakeflow Connect",
+      "ko": "데이터 수집",
+      "children": [
+        {
+          "file": "managed-connectors.html",
+          "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/",
+          "en": "Managed connectors",
+          "ko": "관리형 커넥터",
+          "children": []
+        },
+        {
+          "file": "cloud-object-storage.html",
+          "url": "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/",
+          "en": "Cloud object storage",
+          "ko": "클라우드 오브젝트 스토리지",
+          "children": []
+        },
+        {
+          "file": "kafka.html",
+          "url": "https://docs.databricks.com/aws/en/connect/streaming/kafka/",
+          "en": "Apache Kafka",
+          "ko": "Apache Kafka 연결",
+          "children": []
+        },
+        {
+          "file": "kinesis.html",
+          "url": "https://docs.databricks.com/aws/en/connect/streaming/kinesis",
+          "en": "Amazon Kinesis",
+          "ko": "Amazon Kinesis 연결",
+          "children": []
+        },
+        {
+          "file": "pub-sub.html",
+          "url": "https://docs.databricks.com/aws/en/connect/streaming/pub-sub",
+          "en": "Google Pub/Sub",
+          "ko": "Google Pub/Sub 구독",
+          "children": []
+        },
+        {
+          "file": "sftp.html",
+          "url": "https://docs.databricks.com/aws/en/ingestion/sftp/",
+          "en": "SFTP servers",
+          "ko": "SFTP 서버에서 파일 수집",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "lakeflow-designer.html",
+      "url": "https://docs.databricks.com/aws/en/designer/what-is-lakeflow-designer",
+      "en": "Lakeflow Designer",
+      "ko": "시각적 데이터 준비",
+      "children": [
+        {
+          "file": "build-transformation.html",
+          "url": "https://docs.databricks.com/aws/en/designer/build-transformation",
+          "en": "Create a Visual data prep",
+          "ko": "시각적 데이터 준비 만들기",
+          "children": []
+        },
+        {
+          "file": "ingest-data.html",
+          "url": "https://docs.databricks.com/aws/en/designer/ingest-data",
+          "en": "Ingest data",
+          "ko": "데이터 수집",
+          "children": []
+        },
+        {
+          "file": "built-in-operators.html",
+          "url": "https://docs.databricks.com/aws/en/designer/built-in-operators",
+          "en": "Built-in operators",
+          "ko": "빌트인 연산자",
+          "children": []
+        },
+        {
+          "file": "user-operators.html",
+          "folder": "user-operators",
+          "url": "https://docs.databricks.com/aws/en/designer/user-operators",
+          "en": "User-defined operators",
+          "ko": "사용자 정의 연산자",
+          "children": [
+            {
+              "file": "operators-yaml-ref.html",
+              "url": "https://docs.databricks.com/aws/en/designer/operators-yaml-ref",
+              "en": "YAML reference",
+              "ko": "YAML 레퍼런스",
+              "children": []
+            },
+            {
+              "file": "tutorial-compound-interest-udf.html",
+              "url": "https://docs.databricks.com/aws/en/designer/tutorial-compound-interest-udf",
+              "en": "Tutorial: Compound interest",
+              "ko": "튜토리얼: 복리 계산기",
+              "children": []
+            },
+            {
+              "file": "tutorial-kmeans-clustering-udtf.html",
+              "url": "https://docs.databricks.com/aws/en/designer/tutorial-kmeans-clustering-udtf",
+              "en": "Tutorial: K-means clustering",
+              "ko": "튜토리얼: K-means",
+              "children": []
+            },
+            {
+              "file": "tutorial-send-slack-message-sql-udf.html",
+              "url": "https://docs.databricks.com/aws/en/designer/tutorial-send-slack-message-sql-udf",
+              "en": "Tutorial: Slack message",
+              "ko": "튜토리얼: Slack 메시지",
+              "children": []
+            },
+            {
+              "file": "tutorial-all-ui-widgets.html",
+              "url": "https://docs.databricks.com/aws/en/designer/tutorial-all-ui-widgets",
+              "en": "Tutorial: UI widgets",
+              "ko": "튜토리얼: UI 위젯",
+              "children": []
+            },
+            {
+              "file": "tutorial-gmail-email-sender.html",
+              "url": "https://docs.databricks.com/aws/en/designer/tutorial-gmail-email-sender",
+              "en": "Tutorial: Gmail email",
+              "ko": "튜토리얼: Gmail 이메일",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "folder": "lakeflow-designer"
+    },
+    {
+      "file": "lakeflow-pipelines.html",
+      "folder": "lakeflow-pipelines",
+      "url": "https://docs.databricks.com/aws/en/ldp/",
+      "en": "Lakeflow Spark Declarative Pipelines",
+      "ko": "선언형 파이프라인",
+      "children": [
+        {
+          "file": "concepts.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/concepts",
+          "en": "Concepts",
+          "ko": "개념",
+          "children": []
+        },
+        {
+          "file": "tutorials.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/tutorials",
+          "en": "Tutorials",
+          "ko": "튜토리얼",
+          "children": []
+        },
+        {
+          "file": "develop.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/develop",
+          "en": "Develop pipelines",
+          "ko": "파이프라인 개발",
+          "children": []
+        },
+        {
+          "file": "configure-pipeline.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/configure-pipeline",
+          "en": "Configure pipelines",
+          "ko": "파이프라인 구성",
+          "children": []
+        },
+        {
+          "file": "observability.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/observability",
+          "en": "Monitor pipelines",
+          "ko": "모니터링/관찰성",
+          "children": []
+        },
+        {
+          "file": "dbsql-for-ldp.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/dbsql/dbsql-for-ldp",
+          "en": "Pipelines in Databricks SQL",
+          "ko": "Databricks SQL 파이프라인",
+          "children": []
+        },
+        {
+          "file": "best-practices.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/best-practices",
+          "en": "Best practices",
+          "ko": "모범 사례",
+          "children": []
+        },
+        {
+          "file": "limitations.html",
+          "url": "https://docs.databricks.com/aws/en/ldp/limitations",
+          "en": "Limitations",
+          "ko": "제한 사항",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "lakeflow-jobs.html",
+      "folder": "lakeflow-jobs",
+      "url": "https://docs.databricks.com/aws/en/jobs/",
+      "en": "Lakeflow Jobs",
+      "ko": "작업/잡",
+      "children": [
+        {
+          "file": "jobs-quickstart.html",
+          "url": "https://docs.databricks.com/aws/en/jobs/jobs-quickstart",
+          "en": "Create your first workflow",
+          "ko": "첫 워크플로우 생성 (퀵스타트)",
+          "children": []
+        },
+        {
+          "file": "monitor.html",
+          "url": "https://docs.databricks.com/aws/en/jobs/monitor",
+          "en": "Monitoring and observability",
+          "ko": "모니터링 / 관찰성",
+          "children": []
+        },
+        {
+          "file": "automate.html",
+          "url": "https://docs.databricks.com/aws/en/jobs/automate",
+          "en": "Automate job creation",
+          "ko": "Job 자동화 (CLI / SDK / API)",
+          "children": []
+        },
+        {
+          "file": "airflow.html",
+          "url": "https://docs.databricks.com/aws/en/jobs/how-to/use-airflow-with-jobs",
+          "en": "Orchestrate with Apache Airflow",
+          "ko": "Apache Airflow 연동",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "databricks-runtime.html",
+      "folder": "databricks-runtime",
+      "url": "https://docs.databricks.com/aws/en/spark/",
+      "en": "Databricks Runtime for Apache Spark",
+      "ko": "Spark 런타임",
+      "children": [
+        {
+          "file": "faq.html",
+          "url": "https://docs.databricks.com/aws/en/spark/faq",
+          "en": "Apache Spark on Databricks",
+          "ko": "Databricks의 Apache Spark",
+          "children": []
+        },
+        {
+          "file": "connect-vs-classic.html",
+          "url": "https://docs.databricks.com/aws/en/spark/connect-vs-classic",
+          "en": "Spark Connect vs Spark Classic",
+          "ko": "Spark Connect vs Spark Classic",
+          "children": []
+        },
+        {
+          "file": "conf.html",
+          "url": "https://docs.databricks.com/aws/en/spark/conf",
+          "en": "Set Spark configuration properties",
+          "ko": "Spark 구성 속성 설정",
+          "children": []
+        },
+        {
+          "file": "api-options.html",
+          "url": "https://docs.databricks.com/aws/en/spark/api-options",
+          "en": "Spark API options reference",
+          "ko": "Spark API 옵션 레퍼런스",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "structured-streaming.html",
+      "folder": "structured-streaming",
+      "url": "https://docs.databricks.com/aws/en/structured-streaming/",
+      "en": "Structured Streaming",
+      "ko": "구조적 스트리밍",
+      "children": [
+        {
+          "file": "checkpoints.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/checkpoints",
+          "en": "Checkpoints",
+          "ko": "체크포인트",
+          "children": []
+        },
+        {
+          "file": "output-mode.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/output-mode",
+          "en": "Output mode",
+          "ko": "출력 모드",
+          "children": []
+        },
+        {
+          "file": "triggers.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/triggers",
+          "en": "Trigger intervals",
+          "ko": "트리거 간격",
+          "children": []
+        },
+        {
+          "file": "watermarks.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/watermarks",
+          "en": "Watermarks",
+          "ko": "워터마크",
+          "children": []
+        },
+        {
+          "file": "stateless-streaming.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stateless-streaming",
+          "en": "Stateless streaming queries",
+          "ko": "상태 비저장 스트리밍",
+          "children": []
+        },
+        {
+          "file": "stateful-streaming.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stateful-streaming",
+          "en": "Stateful streaming",
+          "ko": "상태 저장 스트리밍",
+          "children": []
+        },
+        {
+          "file": "stream-monitoring.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stream-monitoring",
+          "en": "Monitor with StreamingQueryListener",
+          "ko": "StreamingQueryListener 모니터링",
+          "children": []
+        },
+        {
+          "file": "real-time-mode.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/concepts",
+          "en": "Real-time mode",
+          "ko": "실시간 모드 (Real-time mode)",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "delta-lake.html",
+      "folder": "delta-lake",
+      "url": "https://docs.databricks.com/aws/en/delta/",
+      "en": "Delta Lake",
+      "ko": "Delta Lake",
+      "children": [
+        {
+          "file": "tutorial.html",
+          "url": "https://docs.databricks.com/aws/en/delta/tutorial",
+          "en": "Getting started",
+          "ko": "시작하기 / 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "merge.html",
+          "url": "https://docs.databricks.com/aws/en/delta/merge",
+          "en": "Updating/Modifying tables (MERGE)",
+          "ko": "MERGE / Upsert",
+          "children": []
+        },
+        {
+          "file": "history.html",
+          "url": "https://docs.databricks.com/aws/en/delta/history",
+          "en": "Querying previous versions (history)",
+          "ko": "히스토리 / 시간 여행",
+          "children": []
+        },
+        {
+          "file": "schema-enforcement.html",
+          "url": "https://docs.databricks.com/aws/en/tables/schema-enforcement",
+          "en": "Delta Lake schema enhancements",
+          "ko": "스키마 적용 / 진화",
+          "children": []
+        },
+        {
+          "file": "clustering.html",
+          "url": "https://docs.databricks.com/aws/en/delta/clustering",
+          "en": "Liquid Clustering",
+          "ko": "Liquid Clustering",
+          "children": []
+        },
+        {
+          "file": "table-details.html",
+          "url": "https://docs.databricks.com/aws/en/delta/table-details",
+          "en": "Review Delta Lake settings (DESCRIBE DETAIL)",
+          "ko": "테이블 세부 정보",
+          "children": []
+        },
+        {
+          "file": "feature-compatibility.html",
+          "url": "https://docs.databricks.com/aws/en/delta/feature-compatibility",
+          "en": "Feature compatibility",
+          "ko": "기능 호환성",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "notebooks.html",
+      "folder": "notebooks",
+      "url": "https://docs.databricks.com/aws/en/notebooks/",
+      "en": "Databricks notebooks",
+      "ko": "노트북",
+      "children": [
+        {
+          "file": "basic-editing.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/basic-editing",
+          "en": "Basic editing",
+          "ko": "기본 편집",
+          "children": []
+        },
+        {
+          "file": "notebooks-code.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/notebooks-code",
+          "en": "Develop code in notebooks",
+          "ko": "코드 개발",
+          "children": []
+        },
+        {
+          "file": "run-notebook.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/run-notebook",
+          "en": "Run notebooks",
+          "ko": "노트북 실행",
+          "children": []
+        },
+        {
+          "file": "widgets.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/widgets",
+          "en": "Databricks widgets",
+          "ko": "위젯",
+          "children": []
+        },
+        {
+          "file": "notebook-outputs.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/notebook-outputs",
+          "en": "Notebook outputs and results",
+          "ko": "출력 / 결과",
+          "children": []
+        },
+        {
+          "file": "notebook-workflows.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/notebook-workflows",
+          "en": "Orchestrate notebooks and modularize code",
+          "ko": "오케스트레이션 / 모듈화",
+          "children": []
+        },
+        {
+          "file": "collaborate.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/notebooks-collaborate",
+          "en": "Collaborate using notebooks",
+          "ko": "협업",
+          "children": []
+        },
+        {
+          "file": "dashboards.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/dashboards",
+          "en": "Dashboards in notebooks",
+          "ko": "대시보드",
+          "children": []
+        },
+        {
+          "file": "best-practices.html",
+          "url": "https://docs.databricks.com/aws/en/notebooks/best-practices",
+          "en": "Best practices",
+          "ko": "모범 사례",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "concepts.html",
+      "folder": "concepts",
+      "url": "https://docs.databricks.com/aws/en/data-engineering/concepts",
+      "en": "Data engineering concepts",
+      "ko": "데이터 엔지니어링 개념",
+      "children": [
+        {
+          "file": "procedural-vs-declarative.html",
+          "url": "https://docs.databricks.com/aws/en/data-engineering/procedural-vs-declarative",
+          "en": "Procedural vs. declarative",
+          "ko": "절차적 vs 선언형",
+          "children": []
+        },
+        {
+          "file": "batch-vs-streaming.html",
+          "url": "https://docs.databricks.com/aws/en/data-engineering/batch-vs-streaming",
+          "en": "Batch vs. streaming",
+          "ko": "배치 vs 스트리밍",
+          "children": []
+        },
+        {
+          "file": "tables-views.html",
+          "url": "https://docs.databricks.com/aws/en/data-engineering/tables-views",
+          "en": "Tables and views",
+          "ko": "테이블과 뷰",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "best-practices.html",
+      "folder": "best-practices",
+      "url": "https://docs.databricks.com/aws/en/data-engineering/best-practices",
+      "en": "Data engineering best practices",
+      "ko": "모범 사례",
+      "children": [
+        {
+          "file": "optimize-joins.html",
+          "url": "https://docs.databricks.com/aws/en/transform/optimize-joins",
+          "en": "Optimize join performance",
+          "ko": "조인 성능 최적화",
+          "children": []
+        },
+        {
+          "file": "data-modeling.html",
+          "url": "https://docs.databricks.com/aws/en/transform/data-modeling",
+          "en": "Data modeling",
+          "ko": "데이터 모델링",
+          "children": []
+        },
+        {
+          "file": "rocksdb-state-store.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/rocksdb-state-store",
+          "en": "RocksDB state store",
+          "ko": "RocksDB 상태 저장소",
+          "children": []
+        },
+        {
+          "file": "async-checkpointing.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/async-checkpointing",
+          "en": "Async checkpoint",
+          "ko": "비동기 체크포인트",
+          "children": []
+        },
+        {
+          "file": "async-progress-checking.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/async-progress-checking",
+          "en": "Async progress tracking",
+          "ko": "비동기 진행 추적",
+          "children": []
+        },
+        {
+          "file": "structured-streaming-production.html",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/production",
+          "en": "Structured streaming production",
+          "ko": "구조적 스트리밍 프로덕션",
+          "children": []
+        },
+        {
+          "file": "validate.html",
+          "url": "https://docs.databricks.com/aws/en/transform/validate",
+          "en": "Clean and validate",
+          "ko": "데이터 정제 및 검증",
+          "children": []
+        },
+        {
+          "file": "observability-best-practices.html",
+          "url": "https://docs.databricks.com/aws/en/data-engineering/observability-best-practices",
+          "en": "Observability best practices",
+          "ko": "관찰성 (Observability)",
+          "children": []
+        },
+        {
+          "file": "fan-in-fan-out.html",
+          "url": "https://docs.databricks.com/aws/en/data-engineering/fan-in-fan-out",
+          "en": "Fan-in / Fan-out architecture",
+          "ko": "Fan-in / Fan-out",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

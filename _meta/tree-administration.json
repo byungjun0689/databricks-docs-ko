@@ -1,0 +1,140 @@
+{
+  "slug": "administration",
+  "en": "Administration",
+  "ko": "관리",
+  "main_url": "https://docs.databricks.com/aws/en/admin/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "concepts.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/admin/admin-concepts",
+      "en": "Administration concepts",
+      "ko": "관리 개념",
+      "children": []
+    },
+    {
+      "file": "account-settings.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/admin/account-settings/",
+      "en": "Account administration",
+      "ko": "계정 관리",
+      "children": []
+    },
+    {
+      "file": "workspace.html",
+      "folder": "workspace",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace/",
+      "en": "Workspace deployment",
+      "ko": "워크스페이스 배포",
+      "children": [
+        {"file": "serverless-workspaces.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/serverless-workspaces", "en": "Create a serverless workspace", "ko": "서버리스 워크스페이스 생성", "children": []},
+        {"file": "create-workspace.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/create-workspace", "en": "Create a classic workspace (account console)", "ko": "클래식 워크스페이스 자동 구성으로 생성", "children": []},
+        {"file": "create-uc-workspace.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/create-uc-workspace", "en": "Create a classic workspace with manual AWS configurations", "ko": "클래식 워크스페이스 수동 AWS 구성으로 생성", "children": []},
+        {"file": "create-workspace-api.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/create-workspace-api", "en": "Create a workspace using the Account API", "ko": "Account API 로 워크스페이스 생성", "children": []},
+        {"file": "terraform.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/terraform", "en": "Create a workspace using Terraform", "ko": "Terraform 으로 워크스페이스 생성", "children": []}
+      ]
+    },
+    {
+      "file": "workspace-settings.html",
+      "folder": "workspace-settings",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/",
+      "en": "Workspace settings",
+      "ko": "워크스페이스 설정",
+      "children": [
+        {"file": "sql.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/sql/", "en": "SQL warehouse admin settings", "ko": "SQL 웨어하우스 관리자 설정", "children": []},
+        {"file": "fleet.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/fleet", "en": "Enable fleet instance types", "ko": "Fleet 인스턴스 유형 활성화", "children": []},
+        {"file": "data-access-configuration.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/sql/data-access-configuration", "en": "Data access configurations", "ko": "데이터 접근 구성", "children": []},
+        {"file": "manage-previews.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews", "en": "Manage Databricks previews", "ko": "Databricks 프리뷰 관리", "children": []},
+        {"file": "appearance.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/appearance", "en": "Workspace appearance settings", "ko": "워크스페이스 외관 설정", "children": []},
+        {"file": "email.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/email", "en": "Workspace email settings", "ko": "워크스페이스 이메일 설정", "children": []},
+        {"file": "default-access-mode.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/default-access-mode", "en": "Default access mode for jobs compute", "ko": "잡 컴퓨트 기본 Access Mode", "children": []},
+        {"file": "notification-destinations.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notification-destinations", "en": "Manage notification destinations", "ko": "알림 목적지 관리", "children": []},
+        {"file": "deletion-vectors.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/deletion-vectors", "en": "Auto-enable deletion vectors", "ko": "Deletion Vectors 자동 활성화", "children": []},
+        {"file": "web-terminal.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/clusters/web-terminal", "en": "Enable the web terminal", "ko": "웹 터미널 활성화", "children": []},
+        {"file": "storage.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/storage", "en": "Purge workspace storage", "ko": "워크스페이스 스토리지 정리", "children": []},
+        {"file": "notebook-results.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notebook-results", "en": "Notebook result storage location", "ko": "노트북 결과 저장 위치", "children": []},
+        {"file": "usage-analytics-tools.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/usage-analytics-tools", "en": "Third-party analytics tools", "ko": "서드파티 분석 도구 관리", "children": []},
+        {"file": "notebooks.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notebooks", "en": "Manage access to notebook features", "ko": "노트북 기능 접근 관리", "children": []},
+        {"file": "disable-upload-data-ui.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/disable-upload-data-ui", "en": "Disable upload data UI", "ko": "데이터 업로드 UI 비활성화", "children": []},
+        {"file": "dbfs-browser.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/dbfs-browser", "en": "DBFS file browser", "ko": "DBFS 파일 브라우저 관리", "children": []},
+        {"file": "enforce-user-isolation.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/enforce-user-isolation", "en": "Enforce user isolation cluster types", "ko": "사용자 격리 클러스터 강제", "children": []},
+        {"file": "manage-ssd.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/clusters/manage-ssd", "en": "Manage SSD storage", "ko": "SSD 스토리지 관리", "children": []},
+        {"file": "workspace-access.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace/workspace-access", "en": "Workspace access for Databricks personnel", "ko": "Databricks 직원 워크스페이스 접근", "children": []},
+        {"file": "imdsv2.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/cloud-configurations/aws/imdsv2", "en": "Enforce AWS IMDSv2 on a workspace", "ko": "AWS IMDSv2 강제 적용", "children": []},
+        {"file": "manage-instance-profiles.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-instance-profiles", "en": "Manage instance profiles", "ko": "인스턴스 프로필 관리", "children": []},
+        {"file": "restrict-workspace-admins.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/restrict-workspace-admins", "en": "Restrict workspace admins", "ko": "워크스페이스 관리자 권한 제한", "children": []}
+      ]
+    },
+    {
+      "file": "users-groups.html",
+      "folder": "users-groups",
+      "url": "https://docs.databricks.com/aws/en/admin/users-groups/",
+      "en": "Identity management",
+      "ko": "사용자/그룹 관리",
+      "children": [
+        {"file": "best-practices.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/best-practices", "en": "Identity best practices", "ko": "ID 모범 사례", "children": []},
+        {"file": "users.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/users", "en": "Users", "ko": "사용자 관리", "children": []},
+        {"file": "service-principals.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/service-principals", "en": "Service principals", "ko": "서비스 프린시펄", "children": []},
+        {"file": "groups.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/groups", "en": "Groups", "ko": "그룹", "children": []},
+        {"file": "automatic-identity-management.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/automatic-identity-management", "en": "Automatic identity management", "ko": "자동 ID 관리", "children": []},
+        {"file": "scim.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/scim", "en": "SCIM provisioning", "ko": "SCIM 동기화", "children": []},
+        {"file": "workspace-local-groups.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/users-groups/workspace-local-groups", "en": "Workspace-local groups (legacy)", "ko": "워크스페이스 로컬 그룹 (레거시)", "children": []}
+      ]
+    },
+    {
+      "file": "policies.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/admin/clusters/policies",
+      "en": "Compute policies",
+      "ko": "컴퓨트 정책",
+      "children": []
+    },
+    {
+      "file": "system-tables.html",
+      "folder": "system-tables",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/",
+      "en": "System tables",
+      "ko": "시스템 테이블",
+      "children": [
+        {"file": "audit-logs.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/audit-logs", "en": "Audit logs", "ko": "감사 로그", "children": []},
+        {"file": "billing.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/billing", "en": "Billable usage", "ko": "청구 사용량", "children": []},
+        {"file": "clean-rooms.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/clean-rooms", "en": "Clean room events", "ko": "클린룸 이벤트", "children": []},
+        {"file": "compute.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/compute", "en": "Clusters", "ko": "컴퓨트(클러스터)", "children": []},
+        {"file": "lineage.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/lineage", "en": "Column lineage", "ko": "데이터 리니지", "children": []},
+        {"file": "data-classification.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/data-classification", "en": "Data classification results", "ko": "데이터 분류", "children": []},
+        {"file": "data-quality-monitoring.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/data-quality-monitoring", "en": "Data quality monitoring results", "ko": "데이터 품질 모니터링", "children": []},
+        {"file": "assistant.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/assistant", "en": "Genie Code events", "ko": "Genie Code 이벤트", "children": []},
+        {"file": "materialization.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/materialization", "en": "Delta Sharing materialization events", "ko": "Delta Sharing 머티리얼라이제이션", "children": []},
+        {"file": "jobs.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs", "en": "Jobs and related tables", "ko": "잡", "children": []},
+        {"file": "marketplace.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/marketplace", "en": "Marketplace tables", "ko": "마켓플레이스", "children": []},
+        {"file": "mlflow.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/mlflow", "en": "MLflow tracking tables", "ko": "MLflow 트래킹", "children": []},
+        {"file": "network.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/network", "en": "Network access events", "ko": "네트워크 접근 이벤트", "children": []},
+        {"file": "pricing.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/pricing", "en": "Pricing", "ko": "가격", "children": []},
+        {"file": "query-history.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/query-history", "en": "Query history", "ko": "쿼리 이력", "children": []},
+        {"file": "warehouse-events.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/warehouse-events", "en": "SQL warehouse events", "ko": "웨어하우스 이벤트", "children": []},
+        {"file": "warehouses.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/warehouses", "en": "SQL warehouses", "ko": "웨어하우스", "children": []},
+        {"file": "workspaces.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/workspaces", "en": "Workspaces", "ko": "워크스페이스", "children": []},
+        {"file": "zerobus-ingest.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/system-tables/zerobus-ingest", "en": "Zerobus Ingest tables", "ko": "Zerobus Ingest", "children": []}
+      ]
+    },
+    {
+      "file": "audit-logs.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/admin/account-settings/audit-logs",
+      "en": "Audit logs",
+      "ko": "감사 로그",
+      "children": []
+    },
+    {
+      "file": "usage.html",
+      "folder": "usage",
+      "url": "https://docs.databricks.com/aws/en/admin/usage/",
+      "en": "Cost management",
+      "ko": "비용 관리",
+      "children": [
+        {"file": "budget-policies.html", "folder": null, "url": "https://docs.databricks.com/aws/en/admin/usage/budget-policies", "en": "Attribute usage with serverless usage policies", "ko": "서버리스 사용 정책으로 비용 속성화", "children": []}
+      ]
+    }
+  ]
+}

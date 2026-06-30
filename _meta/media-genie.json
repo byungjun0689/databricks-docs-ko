@@ -1,0 +1,29 @@
+{
+  "genie": [
+    "https://assets.docs.databricks.com/_static/images/genie/genie-space.gif",
+    "https://docs.databricks.com/aws/en/assets/images/connect-data-42cea1b3d3fa53dbeab2241e25f26a86.png",
+    "https://docs.databricks.com/aws/en/assets/images/review-suggested-queries-50ccae4f6074bb85e60bb42af69a7386.png",
+    "https://docs.databricks.com/aws/en/assets/images/annotated-query-review-9b75d435f36e367fec85c6b4be357080.png",
+    "https://docs.databricks.com/aws/en/assets/images/user-view-dd6c57a8d3c439583d66c15185f35073.png",
+    "https://docs.databricks.com/aws/en/assets/images/thinking-steps-85299331c8c8268c9eb868762fb951e5.png",
+    "https://docs.databricks.com/aws/en/assets/images/example-response-67f917f043b2bf9451e4e6761e0ffab2.png",
+    "https://docs.databricks.com/aws/en/assets/images/text-follow-up-qs-40a7ee5dd369bf1a4a284b9f18d08cc8.png",
+    "https://docs.databricks.com/aws/en/assets/images/format-table-da66b021abc669b8a46c5ba946cacbee.png",
+    "https://assets.docs.databricks.com/_static/images/genie/edit-trusted-param2.gif",
+    "https://docs.databricks.com/aws/en/assets/images/share-genie-chat-4deac9e70c29bd81a535273f765f44dd.png",
+    "https://docs.databricks.com/aws/en/assets/images/upload-file-3d764233f5a93b43994c0773d341569d.png",
+    "https://docs.databricks.com/aws/en/assets/images/delete-file-f27cb9df333ca3ec9129146f54b66f4d.png",
+    "https://docs.databricks.com/aws/en/assets/images/new-chat-window-8575e7f09b08cf77768923c54b731138.png",
+    "https://docs.databricks.com/aws/en/assets/images/monitoring-page-b65cee2a8dd89d853eea74230d22d8db.png",
+    "https://docs.databricks.com/aws/en/assets/images/weekly-digest-a6a88e3099f9a2df7b220deeeece6698.png",
+    "https://docs.databricks.com/aws/en/assets/images/benchmarks-evals-003618a59f84d06e82a0f809109e1d94.png",
+    "https://docs.databricks.com/aws/en/assets/images/view-columns-bae869b2f09c563bfc9cba985ff124c6.png",
+    "https://docs.databricks.com/aws/en/assets/images/usage-guidance-f66702b31f1a45102736b7aba2c3d9ea.png",
+    "https://docs.databricks.com/aws/en/assets/images/joins-6ca867a94d4aeaa36dc34438491f5944.png",
+    "https://docs.databricks.com/aws/en/assets/images/sql-expressions-e626fd674392f57b17ad5cb2796c66e7.png",
+    "https://docs.databricks.com/aws/en/assets/images/add-values-d7659cf98371bfed2f4adbc9eac0246e.png",
+    "https://docs.databricks.com/aws/en/assets/images/refresh-remove-values-38049385ecac820aead8fad6a0bf65a0.png",
+    "https://docs.databricks.com/aws/en/assets/images/review-knowledge-snippets-c3d78f4dccb624c119fafdbb811d3157.png",
+    "https://docs.databricks.com/aws/en/assets/images/give-feedback-a768c938ca5ac042fbb16fac7748c6d8.png"
+  ]
+}

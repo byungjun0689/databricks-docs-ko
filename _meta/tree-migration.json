@@ -1,0 +1,41 @@
+{
+  "slug": "migration",
+  "en": "Migration",
+  "ko": "마이그레이션",
+  "main_url": "https://docs.databricks.com/aws/en/migration/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "spark.html",
+      "folder": "spark",
+      "url": "https://docs.databricks.com/aws/en/migration/spark",
+      "en": "Adapt Apache Spark code",
+      "ko": "Spark 코드 마이그레이션",
+      "children": []
+    },
+    {
+      "file": "etl.html",
+      "folder": "etl",
+      "url": "https://docs.databricks.com/aws/en/migration/etl",
+      "en": "Migrate ETL pipelines",
+      "ko": "ETL 파이프라인 마이그레이션",
+      "children": []
+    },
+    {
+      "file": "warehouse-to-lakehouse.html",
+      "folder": "warehouse-to-lakehouse",
+      "url": "https://docs.databricks.com/aws/en/migration/warehouse-to-lakehouse",
+      "en": "Migrate your data warehouse",
+      "ko": "DW 마이그레이션",
+      "children": []
+    },
+    {
+      "file": "parquet-to-delta.html",
+      "folder": "parquet-to-delta",
+      "url": "https://docs.databricks.com/aws/en/migration/parquet-to-delta-lake",
+      "en": "Parquet to Delta Lake",
+      "ko": "Parquet → Delta",
+      "children": []
+    }
+  ]
+}

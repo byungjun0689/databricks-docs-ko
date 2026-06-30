@@ -1,0 +1,28 @@
+{
+  "data-sharing": [
+    "https://docs.databricks.com/aws/en/assets/images/delta-sharing-65c7e412250042e93f75e44d077848aa.png",
+    "https://docs.databricks.com/aws/en/assets/images/mat-data-sharing-arch-0793364b095007b34e2bc594267b8a3f.png",
+    "https://docs.databricks.com/aws/en/assets/images/marketplace-home-72e2a309bbe34011b7227f4cab62a006.png",
+    "https://docs.databricks.com/aws/en/assets/images/clean-rooms-flow-output-e68cf079658e82c4fee80501d998a4ce.png",
+    "https://docs.databricks.com/aws/en/assets/images/parameterized-partitions-e88462c18172d2952f6537399bb3c841.png",
+    "https://docs.databricks.com/aws/en/assets/images/iceberg-delta-uniform-e8f7a8841409fa19d092ce3d3010967a.png",
+    "https://docs.databricks.com/aws/en/assets/images/share-metastore-078409bb1ea0ffdeae1f0a915930abc5.png",
+    "https://docs.databricks.com/aws/en/assets/images/oidc-policy-8336ef6eb80a6c7032de0f44ecce6b6b.png",
+    "https://docs.databricks.com/aws/en/assets/images/import-provider-new2-a2b752ee2e892ed8b5dfbe6fe85d55ed.png",
+    "https://docs.databricks.com/aws/en/assets/images/upload-cred-snowflake-7db47039137be4e663a4ff8b36afccde.png",
+    "https://docs.databricks.com/aws/en/assets/images/sql-command-snowflake-605973555847669ea92d9406842bf8fd.png",
+    "https://docs.databricks.com/aws/en/assets/images/get-started-provider-private-4395a3bdb3907723deef88a0811253b0.png",
+    "https://docs.databricks.com/aws/en/assets/images/sample-notebook-42e6ecba2a2bc0c44c96070872165af8.png",
+    "https://docs.databricks.com/aws/en/assets/images/create-clean-room-aws-82247472c7e56d120c50af6c21c50329.png",
+    "https://docs.databricks.com/aws/en/assets/images/network-policy-type-03754b53d0077a2f2a9a21a0e910ec83.png",
+    "https://docs.databricks.com/aws/en/assets/images/self-designated-runner-8f671094d7669af8f543e49168b60713.png",
+    "https://docs.databricks.com/aws/en/assets/images/reviews-section-c1fba733176f1ebfd61f1a5fe6528573.png",
+    "https://docs.databricks.com/aws/en/assets/images/difference-view-eda6379acbe84ea71374eacccfd9cddd.png",
+    "https://docs.databricks.com/aws/en/assets/images/approve-reject-81b651f1a8fcbd3bef9788e8ef9fb9d3.png",
+    "https://docs.databricks.com/aws/en/assets/images/auto-approvals-333e7374796763ddf830939934608070.png",
+    "https://docs.databricks.com/aws/en/assets/images/configure-auto-approvals-68e3743ef345ff0d08743bf62bcbe743.png",
+    "https://docs.databricks.com/aws/en/assets/images/get-sharing-identifier-2abc93cb00fef23662158e25a67f4a56.png",
+    "https://docs.databricks.com/aws/en/assets/images/output-schema-run-history-92df37ab0789f130a47fbc003ed16d21.png",
+    "https://docs.databricks.com/aws/en/assets/images/output-schema-run-details-8e533b8ab9af3e17a9caa57f99ccaaf9.png"
+  ]
+}

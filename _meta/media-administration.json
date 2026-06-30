@@ -1,0 +1,16 @@
+{
+  "administration": [
+    "https://databricks.com/aws/en/assets/images/account-console-aws-f75ae85e0ec8fa0b0d21b2ed0fcc8363.png",
+    "https://databricks.com/aws/en/assets/images/admin-settings-e16facd8dba8182ee51286ac4e35f148.png",
+    "https://www.databricks.com/aws/en/assets/images/account-id-9046c76f031dcb1c07695f348b5d7215.png",
+    "https://www.databricks.com/aws/en/assets/images/admin-settings-e16facd8dba8182ee51286ac4e35f148.png",
+    "https://docs.databricks.com/aws/en/assets/images/identity-federation-add-user-from-workspace-435d560465b043a6ad0cdf0a7586bd10.png",
+    "https://docs.databricks.com/aws/en/assets/images/account-level-identity-diagram-3f00f462d1286c92a9f6c3ce649b2c92.png",
+    "https://www.databricks.com/aws/en/assets/images/policy-compliance-76014c4866121ac8ca90a158834bf789.png",
+    "https://www.databricks.com/aws/en/assets/images/out-of-compliance-cd3c796f1107322ec52a945428fcb35b.png",
+    "https://www.databricks.com/aws/en/assets/images/system-tables-erd-690b80220d077015a023f90d59ff7560.svg",
+    "https://www.databricks.com/aws/en/assets/images/top-spending-dashboard-add3699cf317b822121dc42d6274ba54.png",
+    "https://docs.databricks.com/aws/en/assets/images/account-level-scim-diagram-6b97893367688dd0a29bdd7c717a191d.png",
+    "https://docs.databricks.com/aws/en/assets/images/groups-92ed80c12811c331b3719c798a7abaf6.png"
+  ]
+}

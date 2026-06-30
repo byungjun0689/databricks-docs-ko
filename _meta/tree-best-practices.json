@@ -1,0 +1,250 @@
+{
+  "slug": "best-practices",
+  "en": "Best practices",
+  "ko": "모범 사례",
+  "main_url": "https://docs.databricks.com/aws/en/lakehouse-architecture/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "scope.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/scope",
+      "en": "Scope of the lakehouse",
+      "ko": "레이크하우스 범위",
+      "children": []
+    },
+    {
+      "file": "guiding-principles.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/guiding-principles",
+      "en": "Guiding principles",
+      "ko": "핵심 설계 원칙",
+      "children": []
+    },
+    {
+      "file": "reference.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reference",
+      "en": "Reference architectures",
+      "ko": "레퍼런스 아키텍처",
+      "children": []
+    },
+    {
+      "file": "deployment-guide.html",
+      "folder": "deployment-guide",
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/",
+      "en": "Deployment guide",
+      "ko": "배포 가이드",
+      "children": [
+        {
+          "file": "account-setup.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/account-setup",
+          "en": "Phase 1: Account",
+          "ko": "Phase 1: 계정 및 아이덴티티",
+          "children": []
+        },
+        {
+          "file": "workspace-strategy.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/workspace-strategy",
+          "en": "Phase 2: Workspace strategy",
+          "ko": "Phase 2: 워크스페이스 전략",
+          "children": []
+        },
+        {
+          "file": "unity-catalog.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/unity-catalog",
+          "en": "Phase 3: Unity Catalog",
+          "ko": "Phase 3: Unity Catalog",
+          "children": []
+        },
+        {
+          "file": "network.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/network",
+          "en": "Phase 4: Network",
+          "ko": "Phase 4: 네트워크",
+          "children": []
+        },
+        {
+          "file": "storage.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/storage",
+          "en": "Phase 5: Storage",
+          "ko": "Phase 5: 스토리지",
+          "children": []
+        },
+        {
+          "file": "delta-lake.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/delta-lake",
+          "en": "Phase 6: Delta Lake",
+          "ko": "Phase 6: Delta Lake",
+          "children": []
+        },
+        {
+          "file": "iac.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/iac",
+          "en": "Phase 7: IaC",
+          "ko": "Phase 7: IaC",
+          "children": []
+        },
+        {
+          "file": "compute.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/compute",
+          "en": "Phase 8: Compute",
+          "ko": "Phase 8: 컴퓨트",
+          "children": []
+        },
+        {
+          "file": "observability.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/observability",
+          "en": "Phase 9: Observability",
+          "ko": "Phase 9: Observability",
+          "children": []
+        },
+        {
+          "file": "ha-dr.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/ha-dr",
+          "en": "Phase 10: HA & DR",
+          "ko": "Phase 10: HA·DR",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "well-architected.html",
+      "folder": "well-architected",
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/well-architected",
+      "en": "Well-architected framework",
+      "ko": "잘 설계된 프레임워크",
+      "children": [
+        {
+          "file": "operational-excellence.html",
+          "folder": "operational-excellence",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/operational-excellence/",
+          "en": "Operational excellence",
+          "ko": "운영 우수성",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/operational-excellence/best-practices",
+              "en": "Best practices for operational excellence",
+              "ko": "운영 우수성 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "security-compliance-and-privacy.html",
+          "folder": "security-compliance-and-privacy",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/security-compliance-and-privacy/",
+          "en": "Security, compliance, and privacy",
+          "ko": "보안·컴플라이언스·프라이버시",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/security-compliance-and-privacy/best-practices",
+              "en": "Best practices for security, compliance, and privacy",
+              "ko": "보안 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "reliability.html",
+          "folder": "reliability",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reliability/",
+          "en": "Reliability",
+          "ko": "신뢰성",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reliability/best-practices",
+              "en": "Best practices for reliability",
+              "ko": "신뢰성 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "performance-efficiency.html",
+          "folder": "performance-efficiency",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/performance-efficiency/",
+          "en": "Performance efficiency",
+          "ko": "성능 효율",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/performance-efficiency/best-practices",
+              "en": "Best practices for performance efficiency",
+              "ko": "성능 효율 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "cost-optimization.html",
+          "folder": "cost-optimization",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/cost-optimization/",
+          "en": "Cost optimization",
+          "ko": "비용 최적화",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/cost-optimization/best-practices",
+              "en": "Best practices for cost optimization",
+              "ko": "비용 최적화 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "data-governance.html",
+          "folder": "data-governance",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/data-governance/",
+          "en": "Data and AI governance",
+          "ko": "데이터·AI 거버넌스",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/data-governance/best-practices",
+              "en": "Best practices for data and AI governance",
+              "ko": "데이터·AI 거버넌스 모범 사례",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "interoperability-and-usability.html",
+          "folder": "interoperability-and-usability",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/interoperability-and-usability/",
+          "en": "Interoperability and usability",
+          "ko": "상호 운용성과 사용성",
+          "children": [
+            {
+              "file": "best-practices.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/interoperability-and-usability/best-practices",
+              "en": "Best practices for interoperability and usability",
+              "ko": "상호 운용성·사용성 모범 사례",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "slug": "data-warehousing",
+  "en": "Data warehousing",
+  "ko": "데이터 웨어하우징",
+  "main_url": "https://docs.databricks.com/aws/en/sql/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "concepts.html",
+      "folder": "concepts",
+      "url": "https://docs.databricks.com/aws/en/sql/get-started/concepts",
+      "en": "Databricks SQL concepts",
+      "ko": "Databricks SQL 개념",
+      "children": []
+    },
+    {
+      "file": "warehousing-architecture.html",
+      "folder": "warehousing-architecture",
+      "url": "https://docs.databricks.com/aws/en/sql/get-started/data-warehousing-concepts",
+      "en": "Data warehousing architecture",
+      "ko": "DW 아키텍처",
+      "children": []
+    },
+    {
+      "file": "get-started.html",
+      "folder": "get-started",
+      "url": "https://docs.databricks.com/aws/en/sql/get-started/",
+      "en": "Get started with data warehousing",
+      "ko": "시작하기",
+      "children": [
+        {
+          "file": "sample-dashboards.html",
+          "folder": "sample-dashboards",
+          "url": "https://docs.databricks.com/aws/en/sql/get-started/sample-dashboards",
+          "en": "Use sample dashboards",
+          "ko": "샘플 대시보드 사용",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "metric-views.html",
+      "folder": "metric-views",
+      "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/",
+      "en": "Unity Catalog metric views",
+      "ko": "UC 메트릭 뷰",
+      "children": [
+        {
+          "file": "create-edit.html",
+          "folder": "create-edit",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/create-edit",
+          "en": "Create and edit metric views",
+          "ko": "생성 및 편집",
+          "children": []
+        },
+        {
+          "file": "query.html",
+          "folder": "query",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/query",
+          "en": "Query metric views",
+          "ko": "쿼리",
+          "children": []
+        },
+        {
+          "file": "manage.html",
+          "folder": "manage",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/manage",
+          "en": "Manage metric views",
+          "ko": "관리",
+          "children": []
+        },
+        {
+          "file": "tpch-example.html",
+          "folder": "tpch-example",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/tpch-example",
+          "en": "Tutorial: Build a complete metric view with joins",
+          "ko": "TPC-H 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "basic-modeling.html",
+          "folder": "basic-modeling",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/basic-modeling",
+          "en": "Model metric views",
+          "ko": "모델링",
+          "children": []
+        },
+        {
+          "file": "advanced-techniques.html",
+          "folder": "advanced-techniques",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/advanced-techniques",
+          "en": "Advanced techniques for metric views",
+          "ko": "고급 기법",
+          "children": []
+        },
+        {
+          "file": "materialization.html",
+          "folder": "materialization",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/materialization",
+          "en": "Materialization for metric views",
+          "ko": "구체화",
+          "children": []
+        },
+        {
+          "file": "yaml-reference.html",
+          "folder": "yaml-reference",
+          "url": "https://docs.databricks.com/aws/en/business-semantics/metric-views/yaml-reference",
+          "en": "Metric view YAML syntax reference",
+          "ko": "YAML 구문 참조",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "create-dashboard.html",
+      "folder": "create-dashboard",
+      "url": "https://docs.databricks.com/aws/en/dashboards/tutorials/create-dashboard",
+      "en": "Create an AI/BI dashboard",
+      "ko": "AI/BI 대시보드 생성",
+      "children": []
+    },
+    {
+      "file": "sql-reference.html",
+      "folder": "sql-reference",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/",
+      "en": "SQL language reference",
+      "ko": "SQL 언어 레퍼런스",
+      "children": [
+        {
+          "file": "how-to-use.html",
+          "folder": "how-to-use",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/how-to-use",
+          "en": "How to use the SQL reference",
+          "ko": "사용 방법",
+          "children": []
+        },
+        {
+          "file": "sql-ref-syntax-comment.html",
+          "folder": "sql-ref-syntax-comment",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-comment",
+          "en": "Adding comments to SQL statements",
+          "ko": "주석",
+          "children": []
+        },
+        {
+          "file": "sql-ref-reserved-words.html",
+          "folder": "sql-ref-reserved-words",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-reserved-words",
+          "en": "Reserved words and schemas",
+          "ko": "예약어",
+          "children": []
+        },
+        {
+          "file": "sql-ref-identifiers.html",
+          "folder": "sql-ref-identifiers",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-identifiers",
+          "en": "Identifiers",
+          "ko": "식별자",
+          "children": []
+        },
+        {
+          "file": "sql-ref-names.html",
+          "folder": "sql-ref-names",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-names",
+          "en": "Names",
+          "ko": "이름",
+          "children": []
+        },
+        {
+          "file": "sql-ref-expression.html",
+          "folder": "sql-ref-expression",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-expression",
+          "en": "SQL expression",
+          "ko": "SQL 식",
+          "children": []
+        },
+        {
+          "file": "sql-ref-null-semantics.html",
+          "folder": "sql-ref-null-semantics",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-null-semantics",
+          "en": "NULL semantics",
+          "ko": "NULL 의미론",
+          "children": []
+        },
+        {
+          "file": "sql-ref-parameter-marker.html",
+          "folder": "sql-ref-parameter-marker",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-parameter-marker",
+          "en": "Parameter markers",
+          "ko": "매개변수 마커",
+          "children": []
+        },
+        {
+          "file": "sql-ref-variables.html",
+          "folder": "sql-ref-variables",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-variables",
+          "en": "Variables",
+          "ko": "변수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-datatypes.html",
+          "folder": "sql-ref-datatypes",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-datatypes",
+          "en": "Data types",
+          "ko": "데이터 타입",
+          "children": []
+        },
+        {
+          "file": "sql-ref-datetime-pattern.html",
+          "folder": "sql-ref-datetime-pattern",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-datetime-pattern",
+          "en": "Datetime patterns",
+          "ko": "Datetime 패턴",
+          "children": []
+        },
+        {
+          "file": "sql-ref-parameters.html",
+          "folder": "sql-ref-parameters",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-parameters",
+          "en": "Configuration parameters",
+          "ko": "구성 매개변수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-functions.html",
+          "folder": "sql-ref-functions",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-functions",
+          "en": "Functions",
+          "ko": "함수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-functions-builtin.html",
+          "folder": "sql-ref-functions-builtin",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-functions-builtin",
+          "en": "Built-in functions",
+          "ko": "내장 함수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-window-functions.html",
+          "folder": "sql-ref-window-functions",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-window-functions",
+          "en": "Window functions",
+          "ko": "윈도우 함수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-lambda-functions.html",
+          "folder": "sql-ref-lambda-functions",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-lambda-functions",
+          "en": "Lambda functions",
+          "ko": "Lambda 함수",
+          "children": []
+        },
+        {
+          "file": "sql-ref-function-invocation.html",
+          "folder": "sql-ref-function-invocation",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-function-invocation",
+          "en": "Function invocation",
+          "ko": "함수 호출",
+          "children": []
+        },
+        {
+          "file": "sql-ref-privileges.html",
+          "folder": "sql-ref-privileges",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-privileges",
+          "en": "Privileges and securable objects in Unity Catalog",
+          "ko": "권한 및 보안 객체",
+          "children": []
+        },
+        {
+          "file": "sql-ref-scripting.html",
+          "folder": "sql-ref-scripting",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-scripting",
+          "en": "SQL scripting",
+          "ko": "SQL 스크립팅",
+          "children": []
+        },
+        {
+          "file": "sql-ref-information-schema.html",
+          "folder": "sql-ref-information-schema",
+          "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-information-schema",
+          "en": "Information schema",
+          "ko": "정보 스키마",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "sql-warehouse.html",
+      "folder": "sql-warehouse",
+      "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/",
+      "en": "Connect to a SQL warehouse",
+      "ko": "SQL 웨어하우스 연결",
+      "children": []
+    },
+    {
+      "file": "release-notes.html",
+      "folder": "release-notes",
+      "url": "https://docs.databricks.com/aws/en/sql/release-notes/",
+      "en": "Databricks SQL release notes",
+      "ko": "릴리스 노트",
+      "children": [
+        {
+          "file": "2026.html",
+          "folder": "2026",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2026",
+          "en": "Databricks SQL release notes 2026",
+          "ko": "2026 릴리스 노트",
+          "children": []
+        },
+        {
+          "file": "2025.html",
+          "folder": "2025",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2025",
+          "en": "Databricks SQL release notes 2025",
+          "ko": "2025 릴리스 노트",
+          "children": []
+        },
+        {
+          "file": "2024.html",
+          "folder": "2024",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2024",
+          "en": "Databricks SQL release notes 2024",
+          "ko": "2024 릴리스 노트",
+          "children": []
+        },
+        {
+          "file": "2023.html",
+          "folder": "2023",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2023",
+          "en": "Databricks SQL release notes 2023",
+          "ko": "2023 릴리스 노트",
+          "children": []
+        },
+        {
+          "file": "2022.html",
+          "folder": "2022",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2022",
+          "en": "Databricks SQL release notes 2022",
+          "ko": "2022 릴리스 노트",
+          "children": []
+        },
+        {
+          "file": "2021.html",
+          "folder": "2021",
+          "url": "https://docs.databricks.com/aws/en/sql/release-notes/2021",
+          "en": "Databricks SQL release notes 2021",
+          "ko": "2021 릴리스 노트",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

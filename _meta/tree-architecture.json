@@ -1,0 +1,227 @@
+{
+  "slug": "architecture",
+  "en": "Architecture",
+  "ko": "아키텍처",
+  "main_url": "https://docs.databricks.com/aws/en/getting-started/architecture",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "high-level.html",
+      "folder": "high-level",
+      "url": "https://docs.databricks.com/aws/en/getting-started/high-level-architecture",
+      "en": "High-level architecture",
+      "ko": "상위 수준 아키텍처",
+      "children": []
+    },
+    {
+      "file": "well-architected.html",
+      "folder": "well-architected",
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/",
+      "en": "Well-architected lakehouse",
+      "ko": "잘 설계된 레이크하우스",
+      "children": [
+        {
+          "file": "scope.html",
+          "folder": "scope",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/scope",
+          "en": "The scope of the lakehouse",
+          "ko": "레이크하우스 플랫폼 범위",
+          "children": []
+        },
+        {
+          "file": "guiding-principles.html",
+          "folder": "guiding-principles",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/guiding-principles",
+          "en": "Guiding principles",
+          "ko": "레이크하우스 가이딩 원칙",
+          "children": []
+        },
+        {
+          "file": "operational-excellence.html",
+          "folder": "operational-excellence",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/operational-excellence/",
+          "en": "Operational excellence",
+          "ko": "운영 우수성",
+          "children": []
+        },
+        {
+          "file": "security-compliance-and-privacy.html",
+          "folder": "security-compliance-and-privacy",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/security-compliance-and-privacy/",
+          "en": "Security, compliance, and privacy",
+          "ko": "보안, 컴플라이언스 및 프라이버시",
+          "children": []
+        },
+        {
+          "file": "reliability.html",
+          "folder": "reliability",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reliability/",
+          "en": "Reliability",
+          "ko": "신뢰성",
+          "children": []
+        },
+        {
+          "file": "performance-efficiency.html",
+          "folder": "performance-efficiency",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/performance-efficiency/",
+          "en": "Performance efficiency",
+          "ko": "성능 효율성",
+          "children": []
+        },
+        {
+          "file": "cost-optimization.html",
+          "folder": "cost-optimization",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/cost-optimization/",
+          "en": "Cost optimization",
+          "ko": "비용 최적화",
+          "children": []
+        },
+        {
+          "file": "data-governance.html",
+          "folder": "data-governance",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/data-governance/",
+          "en": "Data and AI governance",
+          "ko": "데이터·AI 거버넌스",
+          "children": []
+        },
+        {
+          "file": "interoperability-and-usability.html",
+          "folder": "interoperability-and-usability",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/interoperability-and-usability/",
+          "en": "Interoperability and usability",
+          "ko": "상호운용성과 사용성",
+          "children": []
+        },
+        {
+          "file": "deployment-guide.html",
+          "folder": "deployment-guide",
+          "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/",
+          "en": "Databricks deployment guide",
+          "ko": "Databricks 배포 가이드",
+          "children": [
+            {
+              "file": "account-setup.html",
+              "folder": "account-setup",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/account-setup",
+              "en": "Phase 1: Account",
+              "ko": "Phase 1: 계정 및 ID 전략 설계",
+              "children": []
+            },
+            {
+              "file": "workspace-strategy.html",
+              "folder": "workspace-strategy",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/workspace-strategy",
+              "en": "Phase 2: Workspace strategy",
+              "ko": "Phase 2: 워크스페이스 전략 설계",
+              "children": []
+            },
+            {
+              "file": "unity-catalog.html",
+              "folder": "unity-catalog",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/unity-catalog",
+              "en": "Phase 3: Unity Catalog",
+              "ko": "Phase 3: Unity Catalog 아키텍처 설계",
+              "children": []
+            },
+            {
+              "file": "network.html",
+              "folder": "network",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/network",
+              "en": "Phase 4: Network",
+              "ko": "Phase 4: 네트워크 아키텍처 설계",
+              "children": []
+            },
+            {
+              "file": "storage.html",
+              "folder": "storage",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/storage",
+              "en": "Phase 5: Storage",
+              "ko": "Phase 5: 스토리지 아키텍처 설계",
+              "children": []
+            },
+            {
+              "file": "delta-lake.html",
+              "folder": "delta-lake",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/delta-lake",
+              "en": "Phase 6: Delta Lake",
+              "ko": "Phase 6: Delta Lake 아키텍처 설계",
+              "children": []
+            },
+            {
+              "file": "iac.html",
+              "folder": "iac",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/iac",
+              "en": "Phase 7: IaC",
+              "ko": "Phase 7: Infrastructure as Code 접근법 계획",
+              "children": []
+            },
+            {
+              "file": "compute.html",
+              "folder": "compute",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/compute",
+              "en": "Phase 8: Compute",
+              "ko": "Phase 8: 컴퓨트 구성 설계",
+              "children": []
+            },
+            {
+              "file": "observability.html",
+              "folder": "observability",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/observability",
+              "en": "Phase 9: Observability",
+              "ko": "Phase 9: 관측성 전략 설계",
+              "children": []
+            },
+            {
+              "file": "ha-dr.html",
+              "folder": "ha-dr",
+              "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/deployment-guide/ha-dr",
+              "en": "Phase 10: High availability & DR",
+              "ko": "Phase 10: 고가용성 및 재해 복구 설계",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "reference.html",
+      "folder": "reference",
+      "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reference",
+      "en": "Reference architectures",
+      "ko": "레퍼런스 아키텍처",
+      "children": []
+    },
+    {
+      "file": "acid.html",
+      "folder": "acid",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/acid",
+      "en": "ACID guarantees",
+      "ko": "ACID 보장",
+      "children": []
+    },
+    {
+      "file": "medallion.html",
+      "folder": "medallion",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "en": "Medallion architecture",
+      "ko": "메달리온 아키텍처",
+      "children": []
+    },
+    {
+      "file": "ssot.html",
+      "folder": "ssot",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/ssot",
+      "en": "Single source of truth",
+      "ko": "단일 진실 공급원",
+      "children": []
+    },
+    {
+      "file": "collaboration.html",
+      "folder": "collaboration",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/collaboration",
+      "en": "Discovery and collaboration",
+      "ko": "탐색과 협업",
+      "children": []
+    }
+  ]
+}

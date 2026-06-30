@@ -1,0 +1,27 @@
+{
+  "best-practices": [
+    "https://docs.databricks.com/aws/en/assets/images/scope-cloud-data-framework-30f8ff5556f6fb26218eab89a3b3ba54.png",
+    "https://docs.databricks.com/aws/en/assets/images/scope-lakehouse-aws-bea172477b8bcd6330eceada38bafea4.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-data-as-product-66f2abae01060ca441e12b38ae14f62d.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-no-data-silos-2740518bc09bb7eb0a4342db9c21e781.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-data-self-service-eabdb6dd4092db47e29e39b351107c67.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-organization-data-governance-9c97d16340a0010f068525cc50bc524f.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-open-interfaces-formats-e0ad46f835595a9970c06c5484c4f777.png",
+    "https://docs.databricks.com/aws/en/assets/images/gp-scale-optimize-performance-cost-327c3c9018f583ca28015c48fd2d590a.png",
+    "https://docs.databricks.com/aws/en/assets/images/ref-arch-overview-aws-ac9ab19c5534d2f74eea7e38734be4cb.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-lakeflow-56b0ca399d2f5024cc9348ea21dc21b8.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-batch-e6006665ff04c22ec9c4a4248da33805.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-streaming-cdc-05188366dc97a320f5318faacfaf0b1c.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-ai-8da92b8e6ce0f7e3f1cb2c0b18b66be2.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-ai-agent-b4a4b90b6e8f613bf386acb8a6e21c52.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-bi-114ee3ddee9652bd81a1f858b753ca0d.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-apps-ca7dc3f20457a43b16da0fbfef855f9a.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-lh-federation-61f3ad4b493bfa2a733bd4ad8f875060.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-cat-federation-d40d2234423c48e8f3025c65b96ba429.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-3p-sharing-8de9563e6906406c04b83341104fd90f.png",
+    "https://docs.databricks.com/aws/en/assets/images/aws-ref-arch-d2d-sharing-c6f63bc6e5f9e0a005d4e57f619cba31.png",
+    "https://docs.databricks.com/aws/en/assets/images/well-architected-lakehouse-7d7b521addc268ac8b3d597bafa8cae9.png",
+    "https://docs.databricks.com/aws/en/assets/images/account-level-scim-diagram-6b97893367688dd0a29bdd7c717a191d.png",
+    "https://docs.databricks.com/aws/en/assets/images/workspace-strategy-0dc59e37abbad5a57dc4d546a76c9cf7.png"
+  ]
+}

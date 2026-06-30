@@ -1,0 +1,358 @@
+{
+  "slug": "security",
+  "en": "Security and compliance",
+  "ko": "보안 및 컴플라이언스",
+  "main_url": "https://docs.databricks.com/aws/en/security/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "auth.html",
+      "folder": "auth",
+      "url": "https://docs.databricks.com/aws/en/security/auth/",
+      "en": "Authentication and access control",
+      "ko": "인증 및 접근 제어",
+      "children": [
+        {
+          "file": "single-sign-on.html",
+          "folder": "single-sign-on",
+          "url": "https://docs.databricks.com/aws/en/security/auth/single-sign-on/",
+          "en": "Configure SSO in Databricks",
+          "ko": "Databricks에서 SSO 구성",
+          "children": []
+        },
+        {
+          "file": "jit.html",
+          "folder": "jit",
+          "url": "https://docs.databricks.com/aws/en/security/auth/jit",
+          "en": "Automatically provision users (JIT)",
+          "ko": "사용자 자동 프로비저닝(JIT)",
+          "children": []
+        },
+        {
+          "file": "email-login.html",
+          "folder": "email-login",
+          "url": "https://docs.databricks.com/aws/en/security/auth/email-login",
+          "en": "Sign-in with email or external accounts",
+          "ko": "이메일/외부 계정 로그인",
+          "children": []
+        },
+        {
+          "file": "api-access-permissions.html",
+          "folder": "api-access-permissions",
+          "url": "https://docs.databricks.com/aws/en/security/auth/api-access-permissions",
+          "en": "Manage personal access token permissions",
+          "ko": "개인 액세스 토큰 권한 관리",
+          "children": []
+        },
+        {
+          "file": "access-control.html",
+          "folder": "access-control",
+          "url": "https://docs.databricks.com/aws/en/security/auth/access-control/",
+          "en": "Access control lists",
+          "ko": "접근 제어 목록(ACL)",
+          "children": []
+        },
+        {
+          "file": "entitlements.html",
+          "folder": "entitlements",
+          "url": "https://docs.databricks.com/aws/en/security/auth/entitlements",
+          "en": "Manage entitlements",
+          "ko": "엔타이틀먼트 관리",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "network.html",
+      "folder": "network",
+      "url": "https://docs.databricks.com/aws/en/security/network/",
+      "en": "Networking",
+      "ko": "네트워킹",
+      "children": [
+        {
+          "file": "concepts-architecture.html",
+          "folder": "concepts-architecture",
+          "url": "https://docs.databricks.com/aws/en/security/network/concepts/architecture",
+          "en": "Networking security architecture",
+          "ko": "네트워킹 보안 아키텍처",
+          "children": []
+        },
+        {
+          "file": "front-end.html",
+          "folder": "front-end",
+          "url": "https://docs.databricks.com/aws/en/security/network/front-end/",
+          "en": "Front-end networking",
+          "ko": "프런트엔드 네트워킹",
+          "children": []
+        },
+        {
+          "file": "front-end-private-connect.html",
+          "folder": "front-end-private-connect",
+          "url": "https://docs.databricks.com/aws/en/security/network/front-end/front-end-private-connect",
+          "en": "Inbound PrivateLink",
+          "ko": "인바운드 PrivateLink",
+          "children": []
+        },
+        {
+          "file": "ip-access-list.html",
+          "folder": "ip-access-list",
+          "url": "https://docs.databricks.com/aws/en/security/network/front-end/ip-access-list",
+          "en": "IP access lists overview",
+          "ko": "IP access list 개요",
+          "children": []
+        },
+        {
+          "file": "ip-access-list-workspace.html",
+          "folder": "ip-access-list-workspace",
+          "url": "https://docs.databricks.com/aws/en/security/network/front-end/ip-access-list-workspace",
+          "en": "IP access lists for workspaces",
+          "ko": "워크스페이스용 IP access list",
+          "children": []
+        },
+        {
+          "file": "ip-access-list-account.html",
+          "folder": "ip-access-list-account",
+          "url": "https://docs.databricks.com/aws/en/security/network/front-end/ip-access-list-account",
+          "en": "IP access lists for the account console",
+          "ko": "계정 콘솔용 IP access list",
+          "children": []
+        },
+        {
+          "file": "serverless-network-security.html",
+          "folder": "serverless-network-security",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/",
+          "en": "Serverless compute plane networking",
+          "ko": "서버리스 컴퓨트 플레인 네트워킹",
+          "children": []
+        },
+        {
+          "file": "cost-management.html",
+          "folder": "cost-management",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/cost-management",
+          "en": "Understand data transfer and connectivity costs",
+          "ko": "네트워킹 비용 이해",
+          "children": []
+        },
+        {
+          "file": "pl-aws-resources.html",
+          "folder": "pl-aws-resources",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/pl-aws-resources",
+          "en": "Private connectivity to AWS resources",
+          "ko": "AWS 리소스 프라이빗 연결",
+          "children": []
+        },
+        {
+          "file": "pl-to-internal-network.html",
+          "folder": "pl-to-internal-network",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/pl-to-internal-network",
+          "en": "Private connectivity to resources in your VPC",
+          "ko": "내부 VPC 리소스 프라이빗 연결",
+          "children": []
+        },
+        {
+          "file": "manage-private-endpoint-rules.html",
+          "folder": "manage-private-endpoint-rules",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/manage-private-endpoint-rules",
+          "en": "Manage private endpoint rules",
+          "ko": "프라이빗 엔드포인트 규칙 관리",
+          "children": []
+        },
+        {
+          "file": "network-policies.html",
+          "folder": "network-policies",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/network-policies",
+          "en": "What is serverless egress control?",
+          "ko": "서버리스 이그레스 제어",
+          "children": []
+        },
+        {
+          "file": "manage-network-policies.html",
+          "folder": "manage-network-policies",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/manage-network-policies",
+          "en": "Manage network policies for serverless egress control",
+          "ko": "서버리스 네트워크 정책 관리",
+          "children": []
+        },
+        {
+          "file": "serverless-firewall.html",
+          "folder": "serverless-firewall",
+          "url": "https://docs.databricks.com/aws/en/security/network/serverless-network-security/serverless-firewall",
+          "en": "Configure a firewall for serverless compute access",
+          "ko": "서버리스 방화벽 구성(레거시)",
+          "children": []
+        },
+        {
+          "file": "classic.html",
+          "folder": "classic",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/",
+          "en": "Classic compute plane networking",
+          "ko": "클래식 컴퓨트 플레인 네트워킹",
+          "children": []
+        },
+        {
+          "file": "customer-managed-vpc.html",
+          "folder": "customer-managed-vpc",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/customer-managed-vpc",
+          "en": "Deploy Databricks in a customer-managed VPC",
+          "ko": "customer-managed VPC 배포",
+          "children": []
+        },
+        {
+          "file": "vpc-peering.html",
+          "folder": "vpc-peering",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/vpc-peering",
+          "en": "VPC peering",
+          "ko": "VPC 피어링",
+          "children": []
+        },
+        {
+          "file": "classic-privatelink.html",
+          "folder": "classic-privatelink",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/privatelink",
+          "en": "Configure classic private connectivity to Databricks",
+          "ko": "클래식 컴퓨트 PrivateLink 구성",
+          "children": []
+        },
+        {
+          "file": "private-access-settings.html",
+          "folder": "private-access-settings",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/private-access-settings",
+          "en": "Manage private access settings",
+          "ko": "Private access settings 관리",
+          "children": []
+        },
+        {
+          "file": "vpc-endpoints.html",
+          "folder": "vpc-endpoints",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/vpc-endpoints",
+          "en": "Manage VPC endpoint registrations",
+          "ko": "VPC endpoint registrations 관리",
+          "children": []
+        },
+        {
+          "file": "s3-commit-service.html",
+          "folder": "s3-commit-service",
+          "url": "https://docs.databricks.com/aws/en/security/network/classic/s3-commit-service",
+          "en": "Configure Databricks S3 commit service-related settings",
+          "ko": "S3 commit service 설정",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "keys.html",
+      "folder": "keys",
+      "url": "https://docs.databricks.com/aws/en/security/keys/",
+      "en": "Data security and encryption",
+      "ko": "데이터 보안 및 암호화",
+      "children": [
+        {
+          "file": "customer-managed-keys.html",
+          "folder": "customer-managed-keys",
+          "url": "https://docs.databricks.com/aws/en/security/keys/customer-managed-keys",
+          "en": "Customer-managed keys for encryption",
+          "ko": "암호화용 고객 관리형 키",
+          "children": []
+        },
+        {
+          "file": "sql-encryption.html",
+          "folder": "sql-encryption",
+          "url": "https://docs.databricks.com/aws/en/security/keys/sql-encryption",
+          "en": "Encrypt queries, query history, and query results",
+          "ko": "쿼리/이력/결과 암호화",
+          "children": []
+        },
+        {
+          "file": "kms-s3.html",
+          "folder": "kms-s3",
+          "url": "https://docs.databricks.com/aws/en/security/keys/kms-s3",
+          "en": "Configure encryption for S3 with KMS",
+          "ko": "KMS로 S3 암호화",
+          "children": []
+        },
+        {
+          "file": "encrypt-otw.html",
+          "folder": "encrypt-otw",
+          "url": "https://docs.databricks.com/aws/en/security/keys/encrypt-otw",
+          "en": "Encrypt traffic between cluster worker nodes",
+          "ko": "워커 노드 간 트래픽 암호화",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "secrets.html",
+      "folder": "secrets",
+      "url": "https://docs.databricks.com/aws/en/security/secrets/",
+      "en": "Secret management",
+      "ko": "시크릿 관리",
+      "children": [
+        {
+          "file": "example-secret-workflow.html",
+          "folder": "example-secret-workflow",
+          "url": "https://docs.databricks.com/aws/en/security/secrets/example-secret-workflow",
+          "en": "Tutorial: Create and use a Databricks secret",
+          "ko": "튜토리얼: 시크릿 생성·사용",
+          "children": []
+        },
+        {
+          "file": "secrets-spark-conf-env-var.html",
+          "folder": "secrets-spark-conf-env-var",
+          "url": "https://docs.databricks.com/aws/en/security/secrets/secrets-spark-conf-env-var",
+          "en": "Use a secret in a Spark configuration property or environment variable",
+          "ko": "Spark 구성/환경 변수에서 시크릿 사용",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "privacy.html",
+      "folder": "privacy",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/",
+      "en": "Compliance",
+      "ko": "컴플라이언스",
+      "children": [
+        {
+          "file": "security-profile.html",
+          "folder": "security-profile",
+          "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile",
+          "en": "Compliance security profile",
+          "ko": "컴플라이언스 보안 프로파일",
+          "children": []
+        },
+        {
+          "file": "enhanced-security-monitoring.html",
+          "folder": "enhanced-security-monitoring",
+          "url": "https://docs.databricks.com/aws/en/security/privacy/enhanced-security-monitoring",
+          "en": "Enhanced security monitoring",
+          "ko": "강화된 보안 모니터링",
+          "children": []
+        },
+        {
+          "file": "gdpr-delta.html",
+          "folder": "gdpr-delta",
+          "url": "https://docs.databricks.com/aws/en/security/privacy/gdpr-delta",
+          "en": "Prepare your data for GDPR compliance",
+          "ko": "GDPR 컴플라이언스를 위한 데이터 준비",
+          "children": []
+        },
+        {
+          "file": "export-workspace-data.html",
+          "folder": "export-workspace-data",
+          "url": "https://docs.databricks.com/aws/en/security/privacy/export-workspace-data",
+          "en": "Export workspace data",
+          "ko": "워크스페이스 데이터 내보내기",
+          "children": []
+        },
+        {
+          "file": "gov-cloud.html",
+          "folder": "gov-cloud",
+          "url": "https://docs.databricks.com/aws/en/security/privacy/gov-cloud",
+          "en": "Databricks on AWS GovCloud",
+          "ko": "Databricks on AWS GovCloud",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

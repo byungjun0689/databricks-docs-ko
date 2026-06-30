@@ -1,0 +1,354 @@
+{
+  "slug": "data-governance",
+  "en": "Data governance (Unity Catalog)",
+  "ko": "데이터 거버넌스",
+  "main_url": "https://docs.databricks.com/aws/en/data-governance/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "unity-catalog.html",
+      "folder": "unity-catalog",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/",
+      "en": "What is Unity Catalog?",
+      "ko": "Unity Catalog 소개",
+      "children": [
+        {
+          "file": "securable-objects.html",
+          "folder": "securable-objects",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/securable-objects",
+          "en": "Securable objects",
+          "ko": "보안 객체 참조",
+          "children": []
+        },
+        {
+          "file": "managed-versus-external.html",
+          "folder": "managed-versus-external",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/managed-versus-external",
+          "en": "Managed vs external assets",
+          "ko": "관리형 vs 외부 자산",
+          "children": []
+        },
+        {
+          "file": "requirements.html",
+          "folder": "requirements",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/requirements",
+          "en": "Requirements and limitations",
+          "ko": "요구사항·제한사항",
+          "children": []
+        },
+        {
+          "file": "data-classification.html",
+          "folder": "data-classification",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification",
+          "en": "Data classification",
+          "ko": "데이터 분류",
+          "children": []
+        },
+        {
+          "file": "ai-governance.html",
+          "folder": "ai-governance",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/ai-governance",
+          "en": "AI governance",
+          "ko": "AI 거버넌스",
+          "children": []
+        },
+        {
+          "file": "access-control.html",
+          "folder": "access-control",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/",
+          "en": "Access control",
+          "ko": "접근 제어 개요",
+          "children": [
+            {
+              "file": "permissions-concepts.html",
+              "folder": "permissions-concepts",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/permissions-concepts",
+              "en": "Permissions concepts",
+              "ko": "권한 모델 개념",
+              "children": []
+            },
+            {
+              "file": "privileges-reference.html",
+              "folder": "privileges-reference",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/privileges-reference",
+              "en": "Privileges reference",
+              "ko": "권한 레퍼런스",
+              "children": []
+            },
+            {
+              "file": "workspace-catalog-binding.html",
+              "folder": "workspace-catalog-binding",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/workspace-catalog-binding",
+              "en": "Workspace-catalog binding",
+              "ko": "워크스페이스-카탈로그 바인딩",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "upgrade.html",
+          "folder": "upgrade",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/upgrade/",
+          "en": "Upgrade to Unity Catalog",
+          "ko": "Unity Catalog 업그레이드",
+          "children": [
+            {
+              "file": "create-metastore.html",
+              "folder": "create-metastore",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/create-metastore",
+              "en": "Create a Unity Catalog metastore",
+              "ko": "메타스토어 생성",
+              "children": []
+            },
+            {
+              "file": "migrate.html",
+              "folder": "migrate",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/migrate",
+              "en": "Upgrade Hive tables and views to Unity Catalog",
+              "ko": "Hive 테이블·뷰 업그레이드",
+              "children": []
+            },
+            {
+              "file": "hive-metastore.html",
+              "folder": "hive-metastore",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/hive-metastore",
+              "en": "Work with the legacy Hive metastore alongside Unity Catalog",
+              "ko": "레거시 Hive 메타스토어 병행 사용",
+              "children": []
+            },
+            {
+              "file": "jobs-update.html",
+              "folder": "jobs-update",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/jobs-update",
+              "en": "Update jobs when upgrading legacy workspaces",
+              "ko": "업그레이드 시 잡 업데이트",
+              "children": []
+            },
+            {
+              "file": "disable-hms.html",
+              "folder": "disable-hms",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/disable-hms",
+              "en": "Disable access to the Hive metastore",
+              "ko": "Hive 메타스토어 접근 비활성화",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "get-started.html",
+      "folder": "get-started",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/get-started",
+      "en": "Get started with Unity Catalog",
+      "ko": "UC 시작하기",
+      "children": []
+    },
+    {
+      "file": "manage-privileges.html",
+      "folder": "manage-privileges",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/manage-privileges/",
+      "en": "Manage privileges",
+      "ko": "권한 관리",
+      "children": [
+        {
+          "file": "admin-privileges.html",
+          "folder": "admin-privileges",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/manage-privileges/admin-privileges",
+          "en": "Admin privileges",
+          "ko": "관리자 권한",
+          "children": []
+        },
+        {
+          "file": "access-request-destinations.html",
+          "folder": "access-request-destinations",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/manage-privileges/access-request-destinations",
+          "en": "Access request destinations",
+          "ko": "접근 요청 대상 관리",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "abac.html",
+      "folder": "abac",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/",
+      "en": "Attribute-based access control (ABAC)",
+      "ko": "ABAC",
+      "children": [
+        {
+          "file": "core-concepts.html",
+          "folder": "core-concepts",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/core-concepts",
+          "en": "Core concepts for ABAC",
+          "ko": "ABAC 핵심 개념",
+          "children": []
+        },
+        {
+          "file": "policies.html",
+          "folder": "policies",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/policies",
+          "en": "Create and manage ABAC policies",
+          "ko": "ABAC 정책 생성·관리",
+          "children": []
+        },
+        {
+          "file": "policy-evaluation.html",
+          "folder": "policy-evaluation",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/policy-evaluation",
+          "en": "Policy evaluation and runtime behavior",
+          "ko": "정책 평가·런타임 동작",
+          "children": []
+        },
+        {
+          "file": "common-patterns.html",
+          "folder": "common-patterns",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/common-patterns",
+          "en": "Common patterns",
+          "ko": "일반적인 패턴",
+          "children": []
+        },
+        {
+          "file": "best-practices.html",
+          "folder": "best-practices",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/best-practices",
+          "en": "ABAC best practices",
+          "ko": "ABAC 모범 사례",
+          "children": []
+        },
+        {
+          "file": "performance.html",
+          "folder": "performance",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/performance",
+          "en": "Performance considerations",
+          "ko": "성능 고려사항",
+          "children": []
+        },
+        {
+          "file": "abac-vs-rls-cm.html",
+          "folder": "abac-vs-rls-cm",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/abac-vs-rls-cm",
+          "en": "ABAC vs table-level RLS/CM",
+          "ko": "ABAC vs 테이블 수준 필터·마스크",
+          "children": []
+        },
+        {
+          "file": "requirements.html",
+          "folder": "requirements",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/requirements",
+          "en": "ABAC requirements and limitations",
+          "ko": "ABAC 요구사항·제한사항",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "filters-masks.html",
+      "folder": "filters-masks",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/",
+      "en": "Fine-grained access control",
+      "ko": "세분화된 접근 제어",
+      "children": [
+        {
+          "file": "manually-apply.html",
+          "folder": "manually-apply",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/manually-apply",
+          "en": "Manually apply row filters and column masks",
+          "ko": "행 필터·열 마스크 수동 적용",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "data-lineage.html",
+      "folder": "data-lineage",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-lineage",
+      "en": "Data lineage",
+      "ko": "데이터 리니지",
+      "children": []
+    },
+    {
+      "file": "quality-monitoring.html",
+      "folder": "quality-monitoring",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-quality-monitoring/",
+      "en": "Data quality monitoring",
+      "ko": "데이터 품질 모니터링",
+      "children": [
+        {
+          "file": "anomaly-detection.html",
+          "folder": "anomaly-detection",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-quality-monitoring/anomaly-detection/",
+          "en": "Anomaly detection",
+          "ko": "이상 탐지",
+          "children": [
+            {
+              "file": "alerts.html",
+              "folder": "alerts",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-quality-monitoring/anomaly-detection/alerts",
+              "en": "Alerts for anomaly detection",
+              "ko": "이상 탐지 알림",
+              "children": []
+            },
+            {
+              "file": "results.html",
+              "folder": "results",
+              "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-quality-monitoring/anomaly-detection/results",
+              "en": "Review anomaly detection logged results",
+              "ko": "이상 탐지 결과 검토",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "data-profiling.html",
+          "folder": "data-profiling",
+          "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-quality-monitoring/data-profiling/",
+          "en": "Data profiling",
+          "ko": "데이터 프로파일링",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "certify-deprecate.html",
+      "folder": "certify-deprecate",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/certify-deprecate-data",
+      "en": "Certified / deprecated tags",
+      "ko": "인증/지원 중단 태그",
+      "children": []
+    },
+    {
+      "file": "table-acls.html",
+      "folder": "table-acls",
+      "url": "https://docs.databricks.com/aws/en/data-governance/table-acls/",
+      "en": "Table access control",
+      "ko": "테이블 접근 제어 (레거시)",
+      "children": [
+        {
+          "file": "table-acl.html",
+          "folder": "table-acl",
+          "url": "https://docs.databricks.com/aws/en/data-governance/table-acls/table-acl",
+          "en": "Enable Hive metastore table access control",
+          "ko": "Hive 메타스토어 ACL 활성화",
+          "children": []
+        },
+        {
+          "file": "object-privileges.html",
+          "folder": "object-privileges",
+          "url": "https://docs.databricks.com/aws/en/data-governance/table-acls/object-privileges",
+          "en": "Hive metastore privileges and securable objects",
+          "ko": "Hive 메타스토어 권한·보안 객체",
+          "children": []
+        },
+        {
+          "file": "any-file.html",
+          "folder": "any-file",
+          "url": "https://docs.databricks.com/aws/en/data-governance/table-acls/any-file",
+          "en": "What is the ANY FILE securable?",
+          "ko": "ANY FILE 보안 객체",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

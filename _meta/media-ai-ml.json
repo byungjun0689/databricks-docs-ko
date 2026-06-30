@@ -1,0 +1,23 @@
+{
+  "ai-ml": [
+    "https://assets.docs.databricks.com/_static/images/machine-learning/ai-playground.gif",
+    "https://docs.databricks.com/aws/en/assets/images/complex-data-type-example-18d4e615f2c7e61dffcce1f6358f23c0.png",
+    "https://docs.databricks.com/aws/en/assets/images/serving-endpoints-list-e6f5f52d6c405f624921e5e4c8802af0.png",
+    "https://docs.databricks.com/aws/en/assets/images/mlflow-databricks-integration-ml-fed171835b9207db06e6b4867731a3fe.png",
+    "https://docs.databricks.com/aws/en/assets/images/mlflow-model-tracking-ui-719f2224cc10087b4371b8d4496c066a.png",
+    "https://docs.databricks.com/aws/en/assets/images/uc-model-version-page-674574ad9423349aee3915e8a7a92e3d.png",
+    "https://docs.databricks.com/aws/en/assets/images/complex-deployment-job-9ea629abdeae12c52b0fd7f079d78a7e.png",
+    "https://docs.databricks.com/aws/en/assets/images/model-details-traces-2207f67728bcd54d2d95a640dae97d38.png",
+    "https://docs.databricks.com/aws/en/assets/images/chat-app-92c0ccf53d8580d6ee0760143dd5d76d.png",
+    "https://assets.docs.databricks.com/_static/images/mlflow3/tracing/tracing-top.gif",
+    "https://docs.databricks.com/aws/en/assets/images/flowchart-00c729ac75207b58d9c2243583a30d5a.png",
+    "https://docs.databricks.com/aws/en/assets/images/create-endpoint-0f273f05f01be88f45a4675781681cd0.png",
+    "https://docs.databricks.com/aws/en/assets/images/vector-search-create-endpoint-e03bc766e33da6444359f7697733e255.png",
+    "https://docs.databricks.com/aws/en/assets/images/create-index-button-112670c97b3c591990d38235e761510e.png",
+    "https://docs.databricks.com/aws/en/assets/images/create-index-form-311407b9d6630a016938f6bdea3ef91e.png",
+    "https://docs.databricks.com/aws/en/assets/images/vector-search-advanced-settings-1b27f7b9113fcb2065c9edbc99e3047f.png",
+    "https://docs.databricks.com/aws/en/assets/images/sync-now-f4e56831766a63ef6f7dcf6351bea12e.png",
+    "https://docs.databricks.com/aws/en/assets/images/automl-alerts-3b3174dee68bf42059085aecad29b49d.png",
+    "https://docs.databricks.com/aws/en/assets/images/recommender-system-architecture-6e2049f69a7f46be6a5962ff75b8cf03.png"
+  ]
+}

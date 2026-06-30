@@ -1,0 +1,20 @@
+{
+  "data-warehousing": [
+    "https://docs.databricks.com/aws/en/assets/images/lakehouse-dw-highlight-8477a7eefb66722c0e22fca9d77249d6.png",
+    "https://docs.databricks.com/aws/en/assets/images/DW-lakehouse-layers-be76cec99fa3a25d1167972b010c1e98.png",
+    "https://www.databricks.com/aws/en/assets/images/what-is-e47897bcd7c9a7a16b119c3b1857ee42.png",
+    "https://docs.databricks.com/aws/en/assets/images/sample-lakeview-dash-5f9212753287d145e9bca0355aaa9ac6.png",
+    "https://assets.docs.databricks.com/_static/images/dashboards/lakeview-place-chart.gif",
+    "https://docs.databricks.com/aws/en/assets/images/lakeview-config-panel-37214467936dba19b3c0b80122407b61.png",
+    "https://docs.databricks.com/aws/en/assets/images/lakeview-ex-chart-a3e03e607a348b8f0502e2a6a63f0837.png",
+    "https://assets.docs.databricks.com/_static/images/dashboards/move-widgets.gif",
+    "https://docs.databricks.com/aws/en/assets/images/create-metric-view-f7a979e677a8e8fe148d719e5314b57e.png",
+    "https://docs.databricks.com/aws/en/assets/images/add-measure-bf2b0c9168e0172761cd77e845a3c01d.png",
+    "https://docs.databricks.com/aws/en/assets/images/preview-measure-e0afa9f13e43459127c383bdacf9b466.png",
+    "https://docs.databricks.com/aws/en/assets/images/materialization-pipeline-2717018f381c6648cc6735f0113aecbd.png",
+    "https://docs.databricks.com/aws/en/assets/images/query-execution-9f18392e2bc5f51a8b839af724d4bd4b.png",
+    "https://docs.databricks.com/aws/en/assets/images/aggregate-aware-d12d3057d1aa476aaab5a1c50b1f8be0.png",
+    "https://docs.databricks.com/aws/en/assets/images/metadata-preview-53406140732a680844e05c9d480570ab.png",
+    "https://docs.databricks.com/aws/en/assets/images/can-query-toggle-af6667371a1e658f0645243e4faae52a.png"
+  ]
+}

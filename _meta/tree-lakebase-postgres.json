@@ -1,0 +1,310 @@
+{
+  "slug": "lakebase-postgres",
+  "en": "Lakebase Postgres",
+  "ko": "Lakebase Postgres",
+  "main_url": "https://docs.databricks.com/aws/en/oltp/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "get-started.html",
+      "folder": "get-started",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/get-started",
+      "en": "Get a Postgres database",
+      "ko": "Postgres 시작하기",
+      "children": []
+    },
+    {
+      "file": "synced-tables.html",
+      "folder": "synced-tables",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/quickstart-synced-tables",
+      "en": "Serve lakehouse data",
+      "ko": "레이크하우스 데이터 서빙",
+      "children": []
+    },
+    {
+      "file": "lakebase-cdf.html",
+      "folder": "lakebase-cdf",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/quickstart-lakebase-cdf",
+      "en": "Store Postgres changes",
+      "ko": "Postgres 변경분 저장",
+      "children": []
+    },
+    {
+      "file": "build-applications.html",
+      "folder": "build-applications",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/build-applications",
+      "en": "Build applications",
+      "ko": "애플리케이션 구축",
+      "children": [
+        {
+          "file": "databricks-apps.html",
+          "folder": "databricks-apps",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/databricks-apps",
+          "en": "Databricks Apps",
+          "ko": "Databricks Apps 연동",
+          "children": []
+        },
+        {
+          "file": "tutorial-databricks-apps-autoscaling.html",
+          "folder": "tutorial-databricks-apps-autoscaling",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/tutorial-databricks-apps-autoscaling",
+          "en": "Manual OAuth tutorial",
+          "ko": "수동 OAuth 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "external-apps-connect.html",
+          "folder": "external-apps-connect",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/external-apps-connect",
+          "en": "External apps with SDK",
+          "ko": "SDK로 외부 앱 연결",
+          "children": []
+        },
+        {
+          "file": "external-apps-manual-api.html",
+          "folder": "external-apps-manual-api",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/external-apps-manual-api",
+          "en": "External apps with API",
+          "ko": "REST API로 외부 앱 연결",
+          "children": []
+        },
+        {
+          "file": "data-api.html",
+          "folder": "data-api",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/data-api",
+          "en": "Data API",
+          "ko": "Data API",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "autoscaling.html",
+      "folder": "autoscaling",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/autoscaling",
+      "en": "Autoscaling",
+      "ko": "오토스케일링",
+      "children": []
+    },
+    {
+      "file": "scale-to-zero.html",
+      "folder": "scale-to-zero",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/scale-to-zero",
+      "en": "Scale to zero",
+      "ko": "Scale to zero",
+      "children": []
+    },
+    {
+      "file": "branches.html",
+      "folder": "branches",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/branches",
+      "en": "Branches",
+      "ko": "브랜치",
+      "children": [
+        {
+          "file": "manage-branches.html",
+          "folder": "manage-branches",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/manage-branches",
+          "en": "Manage branches",
+          "ko": "분기 관리",
+          "children": []
+        },
+        {
+          "file": "protected-branches.html",
+          "folder": "protected-branches",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/protected-branches",
+          "en": "Protected branches",
+          "ko": "보호된 분기",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "read-replicas.html",
+      "folder": "read-replicas",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/read-replicas",
+      "en": "Read replicas",
+      "ko": "읽기 복제본",
+      "children": [
+        {
+          "file": "manage-read-replicas.html",
+          "folder": "manage-read-replicas",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/manage-read-replicas",
+          "en": "Manage read replicas",
+          "ko": "읽기 복제본 관리",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "point-in-time-restore.html",
+      "folder": "point-in-time-restore",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/point-in-time-restore",
+      "en": "Instant restore",
+      "ko": "즉시 복구",
+      "children": []
+    },
+    {
+      "file": "high-availability.html",
+      "folder": "high-availability",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/manage-high-availability",
+      "en": "High availability",
+      "ko": "고가용성",
+      "children": []
+    },
+    {
+      "file": "connect.html",
+      "folder": "connect",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/connect",
+      "en": "Connect to your database",
+      "ko": "데이터베이스 연결",
+      "children": [
+        {
+          "file": "connect-overview.html",
+          "folder": "connect-overview",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connect-overview",
+          "en": "Connection quickstart",
+          "ko": "연결 빠른 시작",
+          "children": []
+        },
+        {
+          "file": "connection-strings.html",
+          "folder": "connection-strings",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connection-strings",
+          "en": "Connection strings",
+          "ko": "연결 문자열",
+          "children": []
+        },
+        {
+          "file": "connection-pooling.html",
+          "folder": "connection-pooling",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connection-pooling",
+          "en": "Connection pooling",
+          "ko": "연결 풀링",
+          "children": []
+        },
+        {
+          "file": "framework-examples.html",
+          "folder": "framework-examples",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/framework-examples",
+          "en": "Framework examples",
+          "ko": "프레임워크 예제",
+          "children": []
+        },
+        {
+          "file": "authentication.html",
+          "folder": "authentication",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/authentication",
+          "en": "Authentication",
+          "ko": "인증",
+          "children": []
+        },
+        {
+          "file": "postgres-roles.html",
+          "folder": "postgres-roles",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/postgres-roles",
+          "en": "Manage Postgres roles",
+          "ko": "Postgres 역할 관리",
+          "children": []
+        },
+        {
+          "file": "manage-roles-permissions.html",
+          "folder": "manage-roles-permissions",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/manage-roles-permissions",
+          "en": "Manage permissions",
+          "ko": "권한 관리",
+          "children": []
+        },
+        {
+          "file": "private-link.html",
+          "folder": "private-link",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/private-link",
+          "en": "Private Link for Lakebase Autoscaling",
+          "ko": "Private Link",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "sql-editor.html",
+      "folder": "sql-editor",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/sql-editor",
+      "en": "Query with SQL Editor",
+      "ko": "SQL 에디터 쿼리",
+      "children": []
+    },
+    {
+      "file": "table-editor.html",
+      "folder": "table-editor",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/table-editor",
+      "en": "Tables editor",
+      "ko": "테이블 에디터",
+      "children": []
+    },
+    {
+      "file": "postgres-clients.html",
+      "folder": "postgres-clients",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/postgres-clients",
+      "en": "Postgres clients",
+      "ko": "Postgres 클라이언트",
+      "children": [
+        {
+          "file": "connect-psql.html",
+          "folder": "connect-psql",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connect-psql",
+          "en": "psql",
+          "ko": "psql 연결",
+          "children": []
+        },
+        {
+          "file": "connect-pgadmin.html",
+          "folder": "connect-pgadmin",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connect-pgadmin",
+          "en": "pgAdmin",
+          "ko": "pgAdmin 연결",
+          "children": []
+        },
+        {
+          "file": "connect-dbeaver.html",
+          "folder": "connect-dbeaver",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connect-dbeaver",
+          "en": "DBeaver",
+          "ko": "DBeaver 연결",
+          "children": []
+        },
+        {
+          "file": "connect-pghero.html",
+          "folder": "connect-pghero",
+          "url": "https://docs.databricks.com/aws/en/oltp/projects/connect-pghero",
+          "en": "PgHero",
+          "ko": "PgHero 모니터링",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "point-in-time-branching.html",
+      "folder": "point-in-time-branching",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/point-in-time-branching",
+      "en": "Point-in-time querying",
+      "ko": "특정 시점 데이터 조회",
+      "children": []
+    },
+    {
+      "file": "use-cases.html",
+      "folder": "use-cases",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/use-cases",
+      "en": "Use cases",
+      "ko": "활용 사례",
+      "children": []
+    },
+    {
+      "file": "region-availability.html",
+      "folder": "region-availability",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/manage-projects",
+      "en": "Region availability",
+      "ko": "리전 가용성",
+      "children": []
+    }
+  ]
+}

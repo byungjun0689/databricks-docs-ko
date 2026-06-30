@@ -1,0 +1,11 @@
+{
+  "business-semantics": [
+    "https://docs.databricks.com/aws/en/assets/images/what-is-e47897bcd7c9a7a16b119c3b1857ee42.png",
+    "https://docs.databricks.com/aws/en/assets/images/materialization-pipeline-2717018f381c6648cc6735f0113aecbd.png",
+    "https://docs.databricks.com/aws/en/assets/images/query-execution-9f18392e2bc5f51a8b839af724d4bd4b.png",
+    "https://docs.databricks.com/aws/en/assets/images/aggregate-aware-d12d3057d1aa476aaab5a1c50b1f8be0.png",
+    "https://docs.databricks.com/aws/en/assets/images/create-metric-view-f7a979e677a8e8fe148d719e5314b57e.png",
+    "https://docs.databricks.com/aws/en/assets/images/add-measure-bf2b0c9168e0172761cd77e845a3c01d.png",
+    "https://docs.databricks.com/aws/en/assets/images/preview-measure-e0afa9f13e43459127c383bdacf9b466.png"
+  ]
+}

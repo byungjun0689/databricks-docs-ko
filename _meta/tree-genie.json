@@ -1,0 +1,73 @@
+{
+  "slug": "genie",
+  "en": "Genie",
+  "ko": "Genie",
+  "main_url": "https://docs.databricks.com/aws/en/genie/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "set-up.html",
+      "folder": "set-up",
+      "url": "https://docs.databricks.com/aws/en/genie/set-up",
+      "en": "Create and manage a Genie Space",
+      "ko": "Genie 스페이스 생성",
+      "children": []
+    },
+    {
+      "file": "talk-to-genie.html",
+      "folder": "talk-to-genie",
+      "url": "https://docs.databricks.com/aws/en/genie/talk-to-genie",
+      "en": "Use a Genie Space",
+      "ko": "Genie 스페이스 사용",
+      "children": []
+    },
+    {
+      "file": "best-practices.html",
+      "folder": "best-practices",
+      "url": "https://docs.databricks.com/aws/en/genie/best-practices",
+      "en": "Tune quality (best practices)",
+      "ko": "품질 튜닝 (모범 사례)",
+      "children": []
+    },
+    {
+      "file": "file-upload.html",
+      "folder": "file-upload",
+      "url": "https://docs.databricks.com/aws/en/genie/file-upload",
+      "en": "Upload a file",
+      "ko": "파일 업로드",
+      "children": []
+    },
+    {
+      "file": "conversation-api.html",
+      "folder": "conversation-api",
+      "url": "https://docs.databricks.com/aws/en/genie/conversation-api",
+      "en": "Genie Spaces API",
+      "ko": "Genie 스페이스 API",
+      "children": []
+    },
+    {
+      "file": "monitor.html",
+      "folder": "monitor",
+      "url": "https://docs.databricks.com/aws/en/genie/monitor",
+      "en": "Test and monitor",
+      "ko": "테스트 및 모니터링",
+      "children": []
+    },
+    {
+      "file": "troubleshooting.html",
+      "folder": "troubleshooting",
+      "url": "https://docs.databricks.com/aws/en/genie/troubleshooting",
+      "en": "Troubleshoot Genie Spaces",
+      "ko": "문제 해결",
+      "children": []
+    },
+    {
+      "file": "tune-quality.html",
+      "folder": "tune-quality",
+      "url": "https://docs.databricks.com/aws/en/genie/tune-quality",
+      "en": "Tune Genie Space quality",
+      "ko": "품질 고도화",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "slug": "apache-spark",
+  "en": "Apache Spark",
+  "ko": "Apache Spark",
+  "main_url": "https://docs.databricks.com/aws/en/spark/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "faq.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/spark/faq",
+      "en": "Apache Spark on Databricks",
+      "ko": "Databricks의 Spark",
+      "children": []
+    },
+    {
+      "file": "dataframes.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/getting-started/dataframes",
+      "en": "Load and transform DataFrames",
+      "ko": "DataFrame 로드/변환",
+      "children": []
+    },
+    {
+      "file": "pyspark-basics.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/pyspark/basics",
+      "en": "PySpark basics",
+      "ko": "PySpark 기초",
+      "children": []
+    },
+    {
+      "file": "connect-vs-classic.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/spark/connect-vs-classic",
+      "en": "Spark Connect vs Classic",
+      "ko": "Connect vs Classic 비교",
+      "children": []
+    },
+    {
+      "file": "conf.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/spark/conf",
+      "en": "Spark configuration",
+      "ko": "Spark 구성",
+      "children": []
+    },
+    {
+      "file": "api-options.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/spark/api-options",
+      "en": "Spark API options reference",
+      "ko": "Spark API 옵션 레퍼런스",
+      "children": []
+    },
+    {
+      "file": "structured-streaming.html",
+      "folder": "structured-streaming",
+      "url": "https://docs.databricks.com/aws/en/structured-streaming/concepts",
+      "en": "Structured Streaming",
+      "ko": "Structured Streaming",
+      "children": [
+        {
+          "file": "auto-loader.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/",
+          "en": "Auto Loader",
+          "ko": "Auto Loader",
+          "children": []
+        },
+        {
+          "file": "delta-lake.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/delta-lake",
+          "en": "Delta table streaming reads and writes",
+          "ko": "Delta 테이블 스트리밍 읽기/쓰기",
+          "children": []
+        },
+        {
+          "file": "batch-size.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/batch-size",
+          "en": "Micro-batch size",
+          "ko": "마이크로 배치 크기",
+          "children": []
+        },
+        {
+          "file": "checkpoints.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/checkpoints",
+          "en": "Checkpoints",
+          "ko": "체크포인트",
+          "children": []
+        },
+        {
+          "file": "output-mode.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/output-mode",
+          "en": "Output mode",
+          "ko": "출력 모드",
+          "children": []
+        },
+        {
+          "file": "triggers.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/triggers",
+          "en": "Trigger intervals",
+          "ko": "트리거 간격",
+          "children": []
+        },
+        {
+          "file": "real-time.html",
+          "folder": "real-time",
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/concepts",
+          "en": "Real-time mode in Structured Streaming",
+          "ko": "실시간 모드",
+          "children": [
+            {
+              "file": "setup.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/setup",
+              "en": "Set up real-time mode",
+              "ko": "실시간 모드 설정",
+              "children": []
+            },
+            {
+              "file": "tutorial.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/tutorial",
+              "en": "Tutorial: Run a real-time streaming workload",
+              "ko": "실시간 스트리밍 워크로드 튜토리얼",
+              "children": []
+            },
+            {
+              "file": "examples.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/examples",
+              "en": "Real-time mode examples",
+              "ko": "실시간 모드 예제",
+              "children": []
+            },
+            {
+              "file": "performance.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/performance",
+              "en": "Optimize and monitor real-time mode query performance",
+              "ko": "성능 최적화 및 모니터링",
+              "children": []
+            },
+            {
+              "file": "reference.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/structured-streaming/real-time/reference",
+              "en": "Real-time mode reference",
+              "ko": "실시간 모드 레퍼런스",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "stateless-streaming.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stateless-streaming",
+          "en": "Stateless streaming queries",
+          "ko": "Stateless 스트리밍 쿼리",
+          "children": []
+        },
+        {
+          "file": "watermarks.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/watermarks",
+          "en": "Watermarks",
+          "ko": "워터마크",
+          "children": []
+        },
+        {
+          "file": "stateful-streaming.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stateful-streaming",
+          "en": "Stateful streaming",
+          "ko": "Stateful 스트리밍",
+          "children": []
+        },
+        {
+          "file": "stream-monitoring.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/stream-monitoring",
+          "en": "Monitor with StreamingQueryListener",
+          "ko": "StreamingQueryListener 모니터링",
+          "children": []
+        },
+        {
+          "file": "unity-catalog.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/unity-catalog",
+          "en": "Govern with Unity Catalog",
+          "ko": "Unity Catalog 거버넌스",
+          "children": []
+        },
+        {
+          "file": "tutorial.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/structured-streaming/tutorial",
+          "en": "Run your first Structured Streaming workload",
+          "ko": "첫 Structured Streaming 워크로드 튜토리얼",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "spark-ui-guide.html",
+      "folder": "spark-ui-guide",
+      "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/",
+      "en": "Spark UI diagnostics",
+      "ko": "Spark UI 진단",
+      "children": [
+        {
+          "file": "jobs-timeline.html",
+          "folder": "jobs-timeline",
+          "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/jobs-timeline",
+          "en": "Use the Jobs Timeline to identify major issues",
+          "ko": "Jobs 타임라인",
+          "children": [
+            {
+              "file": "failing-spark-jobs.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/failing-spark-jobs",
+              "en": "Failing jobs or executors removed",
+              "ko": "실패한 잡 또는 실행자",
+              "children": []
+            },
+            {
+              "file": "spark-job-gaps.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/spark-job-gaps",
+              "en": "Gaps between Spark jobs",
+              "ko": "Spark 잡 사이의 간격",
+              "children": []
+            },
+            {
+              "file": "small-spark-jobs.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/small-spark-jobs",
+              "en": "Many small Spark jobs",
+              "ko": "많은 작은 Spark 잡",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "long-spark-stage.html",
+          "folder": "long-spark-stage",
+          "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/long-spark-stage",
+          "en": "Look at longest stage",
+          "ko": "가장 긴 스테이지",
+          "children": [
+            {
+              "file": "long-spark-stage-page.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/long-spark-stage-page",
+              "en": "Look for skew or spill",
+              "ko": "치우침과 스필",
+              "children": []
+            },
+            {
+              "file": "one-spark-task.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/one-spark-task",
+              "en": "One Spark task",
+              "ko": "단일 Spark 태스크",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "long-spark-stage-io.html",
+          "folder": "long-spark-stage-io",
+          "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/long-spark-stage-io",
+          "en": "Determine if longest stage is I/O bound",
+          "ko": "가장 긴 스테이지가 I/O 바운드인지 확인",
+          "children": [
+            {
+              "file": "spark-dag-expensive-read.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/spark-dag-expensive-read",
+              "en": "Identifying an expensive read in Spark's DAG",
+              "ko": "DAG 에서 비싼 읽기 식별",
+              "children": []
+            },
+            {
+              "file": "spark-rewriting-data.html",
+              "folder": null,
+              "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/spark-rewriting-data",
+              "en": "How to determine if Spark is rewriting data",
+              "ko": "Spark 의 데이터 재작성 확인",
+              "children": []
+            }
+          ]
+        },
+        {
+          "file": "slow-spark-stage-low-io.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/optimizations/spark-ui-guide/slow-spark-stage-low-io",
+          "en": "Look for other causes of slow stage runtime",
+          "ko": "느린 스테이지의 다른 원인",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "mllib.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/train-model/mllib",
+      "en": "Apache Spark MLlib",
+      "ko": "Spark MLlib",
+      "children": []
+    },
+    {
+      "file": "api-reference.html",
+      "folder": "api-reference",
+      "url": "https://docs.databricks.com/aws/en/reference/spark",
+      "en": "Apache Spark APIs reference",
+      "ko": "Spark API 레퍼런스",
+      "children": [
+        {
+          "file": "pyspark-reference.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/pyspark/reference/",
+          "en": "PySpark APIs",
+          "ko": "PySpark API 레퍼런스",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "pyspark.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/pyspark/",
+      "en": "PySpark",
+      "ko": "PySpark",
+      "children": []
+    },
+    {
+      "file": "pandas-on-spark.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/pandas/pandas-on-spark",
+      "en": "Pandas API on Spark",
+      "ko": "Pandas API on Spark",
+      "children": []
+    },
+    {
+      "file": "sparkr.html",
+      "folder": "sparkr",
+      "url": "https://docs.databricks.com/aws/en/sparkr/overview",
+      "en": "R for Spark",
+      "ko": "R for Spark",
+      "children": [
+        {
+          "file": "glm-tutorial.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/sparkr/glm-tutorial",
+          "en": "Tutorial: Analyze data with glm",
+          "ko": "GLM 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "dataframes-tables.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/sparkr/dataframes-tables",
+          "en": "Work with DataFrames and tables in R",
+          "ko": "R 에서 DataFrame 다루기",
+          "children": []
+        },
+        {
+          "file": "sparklyr.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/sparkr/sparklyr",
+          "en": "sparklyr",
+          "ko": "sparklyr",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "scala.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/languages/scala",
+      "en": "Scala for Spark",
+      "ko": "Scala for Spark",
+      "children": []
+    }
+  ]
+}

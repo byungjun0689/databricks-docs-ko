@@ -1,0 +1,15 @@
+{
+  "apache-spark": [
+    "https://www.databricks.com/aws/en/assets/images/open-spark-ui-1-622b948b351114cbe1b1b29c5b94f921.png",
+    "https://www.databricks.com/aws/en/assets/images/open-spark-ui-2-96f7c585348ca49db3bfc4a208d00f2d.png",
+    "https://www.databricks.com/sites/default/files/2022-12/gpcicon_small.png",
+    "https://www.databricks.com/aws/en/assets/images/long-stage-1575dcfa2e8c9d80eefa0bd1b4d7bc19.png",
+    "https://www.databricks.com/aws/en/assets/images/long-stage-io-e2a24b5af9a1c769758cabc2249cf8d1.jpeg",
+    "https://www.databricks.com/aws/en/assets/images/long-stage-tasks-cd16c86c31f1b8280322e3e0a8f941eb.jpeg",
+    "https://www.databricks.com/aws/en/assets/images/long-stage-description-7bf4fb8e6365d3449bdfa81ab033301f.png",
+    "https://www.databricks.com/aws/en/assets/images/stage-id-071075ad80ffaf35d5d10723f2f1e335.png",
+    "https://www.databricks.com/aws/en/assets/images/stage-to-sql-f7ba3852d36180fe8773828781cc1a1d.png",
+    "https://www.databricks.com/aws/en/assets/images/sql-dag-2a8f12dd2f61c647627f5904dab9660f.png",
+    "https://www.databricks.com/aws/en/assets/images/write-stats-ea42a244af99b39d4454cbd31902eaef.png"
+  ]
+}

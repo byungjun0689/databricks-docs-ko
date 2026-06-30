@@ -1,0 +1,16 @@
+{
+  "security": [
+    "https://docs.databricks.com/aws/en/img/logo.svg",
+    "https://docs.databricks.com/aws/en/img/logo-dark.svg",
+    "https://www.databricks.com/sites/default/files/2022-12/gpcicon_small.png",
+    "https://docs.databricks.com/aws/en/assets/images/configure-authentication-c4387ca5940a8d6d28cd812cb1ceee08.png",
+    "https://docs.databricks.com/aws/en/assets/images/unified-login-account-3573ae4da7dffb673e939e0ee8b0d2d9.png",
+    "https://docs.databricks.com/aws/en/assets/images/login-email-3218b7eb84e25594fdf6bef277d521dd.png",
+    "https://docs.databricks.com/aws/en/assets/images/networking-classic-serverless-65a6ae23ba1c907fbcfef02f0665890d.png",
+    "https://docs.databricks.com/aws/en/assets/images/networking-classic-5c7b303a3f4c38590559c0dd39fd7ed6.png",
+    "https://docs.databricks.com/aws/en/assets/images/mfa-users-page-21f55e027268925fd086237107f7b7c9.png",
+    "https://docs.databricks.com/aws/en/assets/images/mfa-exception-69e78f10a1408c1e22aa14c4b562393e.png",
+    "https://docs.databricks.com/aws/en/assets/images/passkey-b378fcbf5855964f314de439835c1311.png",
+    "https://docs.databricks.com/aws/en/assets/images/register-auth-app-0f97b72d4a62cd7bed20c06c74cfac5d.png"
+  ]
+}

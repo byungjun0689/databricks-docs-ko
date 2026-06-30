@@ -1,0 +1,278 @@
+{
+  "slug": "ai-ml",
+  "en": "AI and machine learning",
+  "ko": "AI 및 머신러닝",
+  "main_url": "https://docs.databricks.com/aws/en/machine-learning/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "ai-playground.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/large-language-models/ai-playground",
+      "en": "AI Playground",
+      "ko": "AI Playground",
+      "children": []
+    },
+    {
+      "file": "foundation-models.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/foundation-model-overview",
+      "en": "Foundation Models",
+      "ko": "파운데이션 모델",
+      "children": []
+    },
+    {
+      "file": "knowledge-assistant.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/generative-ai/agent-bricks/knowledge-assistant",
+      "en": "Knowledge Assistant",
+      "ko": "Knowledge Assistant",
+      "children": []
+    },
+    {
+      "file": "agent-framework.html",
+      "folder": "agent-framework",
+      "url": "https://docs.databricks.com/aws/en/generative-ai/agent-framework/author-agent",
+      "en": "Agent Framework",
+      "ko": "Agent Framework",
+      "children": [
+        {
+          "file": "agent-tool.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/generative-ai/agent-framework/agent-tool",
+          "en": "Agent tools",
+          "ko": "에이전트 도구",
+          "children": []
+        },
+        {
+          "file": "chat-app.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/generative-ai/agent-framework/chat-app",
+          "en": "Chat App Builder",
+          "ko": "Chat App Builder",
+          "children": []
+        },
+        {
+          "file": "agent-authentication.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/generative-ai/agent-framework/agent-authentication",
+          "en": "Agent authentication",
+          "ko": "에이전트 인증",
+          "children": []
+        },
+        {
+          "file": "productionize-agent.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/generative-ai/agent-framework/productionize-agent",
+          "en": "Productionize agent",
+          "ko": "에이전트 프로덕션화",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "mlflow-genai.html",
+      "folder": "mlflow-genai",
+      "url": "https://docs.databricks.com/aws/en/mlflow3/genai/",
+      "en": "MLflow for GenAI",
+      "ko": "MLflow for GenAI",
+      "children": [
+        {
+          "file": "tracing.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/mlflow3/genai/tracing/",
+          "en": "Tracing",
+          "ko": "MLflow Tracing",
+          "children": []
+        },
+        {
+          "file": "eval-monitor.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/",
+          "en": "Evaluation and monitoring",
+          "ko": "평가 및 모니터링",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "vector-search.html",
+      "folder": "vector-search",
+      "url": "https://docs.databricks.com/aws/en/vector-search/vector-search",
+      "en": "Vector Search",
+      "ko": "Vector Search",
+      "children": [
+        {
+          "file": "create-query-vector-search.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/vector-search/create-query-vector-search",
+          "en": "Create and query vector search",
+          "ko": "엔드포인트와 인덱스 생성/쿼리",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "ai-runtime.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/ai-runtime/",
+      "en": "AI Runtime",
+      "ko": "AI Runtime",
+      "children": []
+    },
+    {
+      "file": "foundation-model-fine-tuning.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/large-language-models/foundation-model-training/",
+      "en": "Foundation Model Fine-tuning",
+      "ko": "파운데이션 모델 파인 튜닝",
+      "children": []
+    },
+    {
+      "file": "automl.html",
+      "folder": "automl",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/automl/",
+      "en": "AutoML",
+      "ko": "AutoML",
+      "children": [
+        {
+          "file": "train-ml-model-automl-ui.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/machine-learning/automl/train-ml-model-automl-ui",
+          "en": "Train ML model via AutoML UI",
+          "ko": "AutoML UI 회귀 모델 학습",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "databricks-runtime-ml.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/databricks-runtime-ml",
+      "en": "Databricks Runtime for ML",
+      "ko": "Databricks Runtime for ML",
+      "children": []
+    },
+    {
+      "file": "mlflow-tracking.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/mlflow/tracking",
+      "en": "MLflow Tracking",
+      "ko": "MLflow Tracking",
+      "children": []
+    },
+    {
+      "file": "feature-engineering.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/feature-store/",
+      "en": "Feature Engineering / Feature Store",
+      "ko": "Feature Engineering / Feature Store",
+      "children": []
+    },
+    {
+      "file": "distributed-training.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/train-model/distributed-training/",
+      "en": "Distributed Training",
+      "ko": "분산 학습",
+      "children": []
+    },
+    {
+      "file": "deep-learning-best-practices.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/train-model/dl-best-practices",
+      "en": "Deep Learning Best Practices",
+      "ko": "딥러닝 모범 사례",
+      "children": []
+    },
+    {
+      "file": "model-serving.html",
+      "folder": "model-serving",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/",
+      "en": "Model Serving",
+      "ko": "Model Serving",
+      "children": [
+        {
+          "file": "manage-serving-endpoints.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/manage-serving-endpoints",
+          "en": "Manage serving endpoints",
+          "ko": "엔드포인트 관리",
+          "children": []
+        },
+        {
+          "file": "create-foundation-model-endpoints.html",
+          "folder": null,
+          "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/create-foundation-model-endpoints",
+          "en": "Create foundation model endpoints",
+          "ko": "파운데이션 모델 엔드포인트 생성",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "ai-gateway.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/",
+      "en": "AI Gateway",
+      "ko": "Unity AI Gateway",
+      "children": []
+    },
+    {
+      "file": "external-models.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/generative-ai/external-models/",
+      "en": "External Models",
+      "ko": "External Models",
+      "children": []
+    },
+    {
+      "file": "foundation-model-apis.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/",
+      "en": "Foundation Model APIs",
+      "ko": "Foundation Model APIs",
+      "children": []
+    },
+    {
+      "file": "mlflow-models.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/mlflow/",
+      "en": "MLflow for Models",
+      "ko": "MLflow for Models",
+      "children": []
+    },
+    {
+      "file": "models-in-uc.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/manage-model-lifecycle/",
+      "en": "Models in Unity Catalog",
+      "ko": "Models in Unity Catalog",
+      "children": []
+    },
+    {
+      "file": "ray.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/ray/",
+      "en": "Ray on Databricks",
+      "ko": "Ray on Databricks",
+      "children": []
+    },
+    {
+      "file": "mlops-workflows.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/mlops/mlops-workflow",
+      "en": "MLOps Workflows",
+      "ko": "MLOps 워크플로우",
+      "children": []
+    },
+    {
+      "file": "reference-solutions.html",
+      "folder": null,
+      "url": "https://docs.databricks.com/aws/en/machine-learning/reference-solutions/",
+      "en": "Reference Solutions",
+      "ko": "ML 참조 솔루션",
+      "children": []
+    }
+  ]
+}

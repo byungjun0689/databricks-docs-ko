@@ -1,0 +1,259 @@
+{
+  "slug": "tables",
+  "en": "Tables",
+  "ko": "테이블",
+  "main_url": "https://docs.databricks.com/aws/en/tables/",
+  "main_file": "index.html",
+  "children": [
+    {
+      "file": "managed.html",
+      "folder": "managed",
+      "url": "https://docs.databricks.com/aws/en/tables/managed",
+      "en": "Unity Catalog managed tables",
+      "ko": "UC 관리형 테이블",
+      "children": []
+    },
+    {
+      "file": "temporary.html",
+      "folder": "temporary",
+      "url": "https://docs.databricks.com/aws/en/tables/temporary-tables",
+      "en": "Temporary tables",
+      "ko": "임시 테이블",
+      "children": []
+    },
+    {
+      "file": "external.html",
+      "folder": "external",
+      "url": "https://docs.databricks.com/aws/en/tables/external",
+      "en": "External tables",
+      "ko": "외부 테이블",
+      "children": []
+    },
+    {
+      "file": "foreign.html",
+      "folder": "foreign",
+      "url": "https://docs.databricks.com/aws/en/tables/foreign",
+      "en": "Foreign tables",
+      "ko": "외래 테이블",
+      "children": []
+    },
+    {
+      "file": "delta.html",
+      "folder": "delta",
+      "url": "https://docs.databricks.com/aws/en/delta/",
+      "en": "Delta Lake",
+      "ko": "Delta Lake",
+      "children": [
+        {
+          "file": "tutorial.html",
+          "folder": "tutorial",
+          "url": "https://docs.databricks.com/aws/en/delta/tutorial",
+          "en": "Tutorial: Create and manage Delta Lake tables",
+          "ko": "Delta Lake 테이블 생성 및 관리 튜토리얼",
+          "children": []
+        },
+        {
+          "file": "best-practices.html",
+          "folder": "best-practices",
+          "url": "https://docs.databricks.com/aws/en/delta/best-practices",
+          "en": "Best practices for Delta Lake",
+          "ko": "Delta Lake 모범 사례",
+          "children": []
+        },
+        {
+          "file": "merge.html",
+          "folder": "merge",
+          "url": "https://docs.databricks.com/aws/en/delta/merge",
+          "en": "Upsert into a Delta Lake table using merge",
+          "ko": "MERGE로 Delta 테이블에 Upsert",
+          "children": []
+        },
+        {
+          "file": "selective-overwrite.html",
+          "folder": "selective-overwrite",
+          "url": "https://docs.databricks.com/aws/en/delta/selective-overwrite",
+          "en": "Selectively overwrite data with Delta Lake",
+          "ko": "데이터 선택적 덮어쓰기",
+          "children": []
+        },
+        {
+          "file": "update-schema.html",
+          "folder": "update-schema",
+          "url": "https://docs.databricks.com/aws/en/delta/update-schema",
+          "en": "Update table schema",
+          "ko": "테이블 스키마 업데이트",
+          "children": []
+        },
+        {
+          "file": "column-mapping.html",
+          "folder": "column-mapping",
+          "url": "https://docs.databricks.com/aws/en/delta/column-mapping",
+          "en": "Rename and drop columns with Delta Lake column mapping",
+          "ko": "컬럼 매핑으로 컬럼 이름/삭제 변경",
+          "children": []
+        },
+        {
+          "file": "delta-change-data-feed.html",
+          "folder": "delta-change-data-feed",
+          "url": "https://docs.databricks.com/aws/en/delta/delta-change-data-feed",
+          "en": "Use Delta Lake change data feed on Databricks",
+          "ko": "Delta Lake 변경 데이터 피드(CDF)",
+          "children": []
+        },
+        {
+          "file": "history.html",
+          "folder": "history",
+          "url": "https://docs.databricks.com/aws/en/delta/history",
+          "en": "Work with table history",
+          "ko": "테이블 이력으로 작업하기",
+          "children": []
+        },
+        {
+          "file": "generated-columns.html",
+          "folder": "generated-columns",
+          "url": "https://docs.databricks.com/aws/en/delta/generated-columns",
+          "en": "Delta Lake generated columns",
+          "ko": "Delta Lake 생성 컬럼",
+          "children": []
+        },
+        {
+          "file": "custom-metadata.html",
+          "folder": "custom-metadata",
+          "url": "https://docs.databricks.com/aws/en/delta/custom-metadata",
+          "en": "Enrich tables with custom metadata",
+          "ko": "사용자 정의 메타데이터로 테이블 확장",
+          "children": []
+        },
+        {
+          "file": "clustering.html",
+          "folder": "clustering",
+          "url": "https://docs.databricks.com/aws/en/delta/clustering",
+          "en": "Use liquid clustering for tables",
+          "ko": "테이블에 리퀴드 클러스터링 사용",
+          "children": []
+        },
+        {
+          "file": "data-skipping.html",
+          "folder": "data-skipping",
+          "url": "https://docs.databricks.com/aws/en/delta/data-skipping",
+          "en": "Data skipping",
+          "ko": "데이터 스키핑",
+          "children": []
+        },
+        {
+          "file": "optimize.html",
+          "folder": "optimize",
+          "url": "https://docs.databricks.com/aws/en/delta/optimize",
+          "en": "Optimize data file layout",
+          "ko": "데이터 파일 레이아웃 최적화 (OPTIMIZE)",
+          "children": []
+        },
+        {
+          "file": "vacuum.html",
+          "folder": "vacuum",
+          "url": "https://docs.databricks.com/aws/en/delta/vacuum",
+          "en": "Remove unused data files with vacuum",
+          "ko": "VACUUM으로 미사용 데이터 파일 제거",
+          "children": []
+        },
+        {
+          "file": "tune-file-size.html",
+          "folder": "tune-file-size",
+          "url": "https://docs.databricks.com/aws/en/delta/tune-file-size",
+          "en": "Control data file size",
+          "ko": "데이터 파일 크기 제어",
+          "children": []
+        },
+        {
+          "file": "table-details.html",
+          "folder": "table-details",
+          "url": "https://docs.databricks.com/aws/en/delta/table-details",
+          "en": "Review table details with describe detail",
+          "ko": "DESCRIBE DETAIL로 테이블 세부 정보 조회",
+          "children": []
+        },
+        {
+          "file": "table-properties.html",
+          "folder": "table-properties",
+          "url": "https://docs.databricks.com/aws/en/delta/table-properties",
+          "en": "Table properties reference",
+          "ko": "테이블 속성 레퍼런스",
+          "children": []
+        },
+        {
+          "file": "feature-compatibility.html",
+          "folder": "feature-compatibility",
+          "url": "https://docs.databricks.com/aws/en/delta/feature-compatibility",
+          "en": "Delta Lake feature compatibility and protocols",
+          "ko": "Delta Lake 기능 호환성과 프로토콜",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "iceberg.html",
+      "folder": "iceberg",
+      "url": "https://docs.databricks.com/aws/en/iceberg/",
+      "en": "Apache Iceberg",
+      "ko": "Apache Iceberg",
+      "children": [
+        {
+          "file": "iceberg-v3.html",
+          "folder": "iceberg-v3",
+          "url": "https://docs.databricks.com/aws/en/iceberg/iceberg-v3",
+          "en": "Use Apache Iceberg v3 features",
+          "ko": "Apache Iceberg v3 기능 사용",
+          "children": []
+        }
+      ]
+    },
+    {
+      "file": "constraints.html",
+      "folder": "constraints",
+      "url": "https://docs.databricks.com/aws/en/tables/constraints",
+      "en": "Table constraints",
+      "ko": "제약 조건",
+      "children": []
+    },
+    {
+      "file": "schema-enforcement.html",
+      "folder": "schema-enforcement",
+      "url": "https://docs.databricks.com/aws/en/tables/schema-enforcement",
+      "en": "Schema enforcement",
+      "ko": "스키마 강제",
+      "children": []
+    },
+    {
+      "file": "partitions.html",
+      "folder": "partitions",
+      "url": "https://docs.databricks.com/aws/en/tables/partitions",
+      "en": "Table partitioning",
+      "ko": "파티셔닝",
+      "children": []
+    },
+    {
+      "file": "size.html",
+      "folder": "size",
+      "url": "https://docs.databricks.com/aws/en/tables/size",
+      "en": "Table size monitoring",
+      "ko": "크기 모니터링",
+      "children": []
+    },
+    {
+      "file": "convert-managed.html",
+      "folder": "convert-managed",
+      "url": "https://docs.databricks.com/aws/en/tables/convert-external-managed",
+      "en": "Convert external to managed",
+      "ko": "외부→관리형 변환",
+      "children": []
+    },
+    {
+      "file": "partition-discovery.html",
+      "folder": "partition-discovery",
+      "url": "https://docs.databricks.com/aws/en/tables/external-partition-discovery",
+      "en": "External partition discovery",
+      "ko": "외부 파티션 탐색",
+      "children": []
+    }
+  ]
+}
